@@ -3,3 +3,10 @@
 *.pyc
 *build/
 *egg-info/
+.cache/
+.venv/
+__pycache__/
+dist/
+
+# eval runs stay local (tens of MB of traces); keep a run's review.md with `git add -f`
+evals/results/run-*/
