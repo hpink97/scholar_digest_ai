@@ -227,6 +227,7 @@ def test_reader_guide_and_study_checklist_reach_the_model():
     assert "Reader guide: undergraduate" in instructions
     assert "Study checklist: lab or animal experiment" in instructions  # classifier's pick
     assert "Length: standard" in instructions and "Pre-check" not in prompt
+    assert "Guide: disputed or non-consensus findings" in instructions
 
     instructions, _ = capture("young learner")
     assert "Reader guide: young learner" in instructions and "Study checklist" not in instructions

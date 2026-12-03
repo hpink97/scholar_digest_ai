@@ -137,6 +137,7 @@ def paper_and_profile(ctx: RunContext[Deps]) -> str:
             f"This paper is a {ctx.deps.study_type}. Use this checklist for the limitations and "
             f"evidence parts the reader guide asks for:\n{guide('appraisal', stem)}"
         )
+    parts.append(guide("standing", "disputed"))
     parts += [
         f"Length: {prof.length}. Use the matching shape from the reader guide.",
         f"Respond in {prof.language}; translate quotes' meaning, but keep the quote field verbatim.",

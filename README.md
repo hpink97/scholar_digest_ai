@@ -115,7 +115,7 @@ scholar_digest/
 ├── research.py  # OpenAlex search (reviews first), grader + reader sub-agents, RefNote
 ├── agent.py     # Main PydanticAI agent: tools, quote validator, pre-check, study type, ask()
 ├── audience.py  # Reader levels and study types -> guides
-├── skills/      # The guides: audiences/<level>.md, appraisal/<study type>.md
+├── skills/      # The guides: audiences/<level>.md, appraisal/<study type>.md, standing/disputed.md
 ├── config.py    # Model tiers, budgets
 └── cli.py       # `scholar-digest` command
 app.py           # Streamlit UI (optional `ui` group)
@@ -150,6 +150,7 @@ How to answer lives in markdown, not code, so you can change it without touching
 
   A test checks that every guide has them all.
 - `scholar_digest/skills/appraisal/<study type>.md`: one checklist per study design.
+- `scholar_digest/skills/standing/disputed.md`: disputed or non-consensus findings. It says when to check where a paper stands (health or policy claims, surprising effects, older papers), how to research it (`since` for replications and critiques, `evidence` for larger trials and reviews, weighed by strength), and how to answer: say where it stands early, without false balance, at the reader's level. It goes to every run, because whether a paper is disputed is only known after research.
 
 The base prompt in `agent.py` holds only the rules every answer shares: untrusted input, quote citations, tool use. Code picks the guides (the level comes from the user, the study type from a cheap classifier), so the model never spends a turn deciding what to load. To add a level, add a guide and an entry in `audience.AUDIENCES`; the entry sets its readability ceiling, and whether it gets a review search and a study checklist.
 
