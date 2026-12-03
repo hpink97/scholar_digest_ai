@@ -1,0 +1,3862 @@
+{
+ "results": {
+  "grade": [
+   {
+    "model": "decisions:typesafe/jev-1.14",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.031814999999999996,
+    "p50_seconds": 0.44601114600664005,
+    "usd_total": 0.00019088999999999998
+   },
+   {
+    "model": "decisions:scaledown/classify-1",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.027999999999999997,
+    "p50_seconds": 0.6583958129631355,
+    "usd_total": 0.000168
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.1442,
+    "p50_seconds": 1.1780756870284677,
+    "usd_total": 0.0008652
+   },
+   {
+    "model": "upstage/solar-mini-4-5",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.007706666666666667,
+    "p50_seconds": 0.9732117709936574,
+    "usd_total": 4.6240000000000005e-05
+   },
+   {
+    "model": "qwen/qwen3.5-9b",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.06273333333333332,
+    "p50_seconds": 0.778918354480993,
+    "usd_total": 0.00037639999999999993
+   },
+   {
+    "model": "thinkingmachines/inkling-2-mini",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.14254,
+    "p50_seconds": 4.8924106460181065,
+    "usd_total": 0.00085524
+   },
+   {
+    "model": "openai/gpt-5.4-nano",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.11719999999999998,
+    "p50_seconds": 0.7061609794618562,
+    "usd_total": 0.0007032
+   },
+   {
+    "model": "google/gemini-3.1-flash-lite",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.13449999999999998,
+    "p50_seconds": 0.8376444374443963,
+    "usd_total": 0.000807
+   },
+   {
+    "model": "meta/muse-ember",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.4452333333333333,
+    "p50_seconds": 2.3896521250135265,
+    "usd_total": 0.0026714
+   },
+   {
+    "model": "mistralai/ministral-8b-2512",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.073425,
+    "p50_seconds": 0.6691899999859743,
+    "usd_total": 0.00044055
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "primary": 0.875,
+    "ranking": 0.875,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 0.11904950000000002,
+    "p50_seconds": 0.9055048334412277,
+    "usd_total": 0.000714297
+   },
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 1.899,
+    "p50_seconds": 0.986549333028961,
+    "usd_total": 0.011394
+   },
+   {
+    "model": "openai/gpt-6.2-sol",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 1.3526666666666667,
+    "p50_seconds": 1.4481147915357724,
+    "usd_total": 0.008116
+   },
+   {
+    "model": "google/gemini-4-neon",
+    "primary": 0.75,
+    "ranking": 0.75,
+    "own_scored_2plus": 1,
+    "off_field_scored_0": 0,
+    "n": 4,
+    "calls": 6,
+    "failures": 0,
+    "usd_per_1k_calls": 10.609,
+    "p50_seconds": 6.66719656297937,
+    "usd_total": 0.063654
+   }
+  ],
+  "gate": [
+   {
+    "model": "decisions:typesafe/jev-1.14",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.028812,
+    "p50_seconds": 0.21030483301728964,
+    "usd_total": 5.7624e-05
+   },
+   {
+    "model": "decisions:scaledown/classify-1",
+    "primary": 0.5,
+    "accuracy": 0.5,
+    "recall_needs_literature": 0,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.02502,
+    "p50_seconds": 0.5283340000314638,
+    "usd_total": 5.004e-05
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.13349999999999998,
+    "p50_seconds": 1.3047662710305303,
+    "usd_total": 0.000267
+   },
+   {
+    "model": "upstage/solar-mini-4-5",
+    "primary": 0.5,
+    "accuracy": 0.5,
+    "recall_needs_literature": 1,
+    "specificity": 0,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.007725,
+    "p50_seconds": 1.122349020501133,
+    "usd_total": 1.545e-05
+   },
+   {
+    "model": "qwen/qwen3.5-9b",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.0632075,
+    "p50_seconds": 0.377585353970062,
+    "usd_total": 0.000126415
+   },
+   {
+    "model": "thinkingmachines/inkling-2-mini",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.10520999999999998,
+    "p50_seconds": 4.8019061455270275,
+    "usd_total": 0.00021041999999999998
+   },
+   {
+    "model": "openai/gpt-5.4-nano",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.11375,
+    "p50_seconds": 0.7619232294964604,
+    "usd_total": 0.0002275
+   },
+   {
+    "model": "google/gemini-3.1-flash-lite",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.13099999999999998,
+    "p50_seconds": 0.7089121250319295,
+    "usd_total": 0.00026199999999999997
+   },
+   {
+    "model": "meta/muse-ember",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.3787,
+    "p50_seconds": 2.5495831039734185,
+    "usd_total": 0.0007574
+   },
+   {
+    "model": "mistralai/ministral-8b-2512",
+    "primary": 0.5,
+    "accuracy": 0.5,
+    "recall_needs_literature": 1,
+    "specificity": 0,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.07492499999999999,
+    "p50_seconds": 0.5820922295097262,
+    "usd_total": 0.00014984999999999998
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 0.17320049999999998,
+    "p50_seconds": 0.9911699375370517,
+    "usd_total": 0.000346401
+   },
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 1.82,
+    "p50_seconds": 0.9965877294889651,
+    "usd_total": 0.00364
+   },
+   {
+    "model": "openai/gpt-6.2-sol",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 1.105,
+    "p50_seconds": 1.1488069579936564,
+    "usd_total": 0.00221
+   },
+   {
+    "model": "google/gemini-4-neon",
+    "primary": 1,
+    "accuracy": 1,
+    "recall_needs_literature": 1,
+    "specificity": 1,
+    "n": 2,
+    "calls": 2,
+    "failures": 0,
+    "usd_per_1k_calls": 6.0569999999999995,
+    "p50_seconds": 4.427272208034992,
+    "usd_total": 0.012114
+   }
+  ],
+  "judge": [
+   {
+    "model": "decisions:typesafe/jev-1.14",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.028402499999999997,
+    "p50_seconds": 0.22892420849530026,
+    "usd_total": 0.00011360999999999999
+   },
+   {
+    "model": "decisions:scaledown/classify-1",
+    "primary": 0.75,
+    "balanced_accuracy": 0.75,
+    "accepts_supported": 1,
+    "rejects_unsupported": 0.5,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.02463,
+    "p50_seconds": 0.4264918540138751,
+    "usd_total": 9.852e-05
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.08729999999999999,
+    "p50_seconds": 1.1041345410631038,
+    "usd_total": 0.0003492
+   },
+   {
+    "model": "upstage/solar-mini-4-5",
+    "primary": 0.75,
+    "balanced_accuracy": 0.75,
+    "accepts_supported": 1,
+    "rejects_unsupported": 0.5,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.007402500000000001,
+    "p50_seconds": 1.0514352295431308,
+    "usd_total": 2.9610000000000003e-05
+   },
+   {
+    "model": "qwen/qwen3.5-9b",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.061408750000000005,
+    "p50_seconds": 0.5775085419882089,
+    "usd_total": 0.000245635
+   },
+   {
+    "model": "thinkingmachines/inkling-2-mini",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.09931499999999999,
+    "p50_seconds": 17.113954145926982,
+    "usd_total": 0.00039726
+   },
+   {
+    "model": "openai/gpt-5.4-nano",
+    "primary": 0.75,
+    "balanced_accuracy": 0.75,
+    "accepts_supported": 1,
+    "rejects_unsupported": 0.5,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.10805,
+    "p50_seconds": 0.6854195624473505,
+    "usd_total": 0.0004322
+   },
+   {
+    "model": "google/gemini-3.1-flash-lite",
+    "primary": 0.75,
+    "balanced_accuracy": 0.75,
+    "accepts_supported": 1,
+    "rejects_unsupported": 0.5,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.1238125,
+    "p50_seconds": 0.7529807910323143,
+    "usd_total": 0.00049525
+   },
+   {
+    "model": "meta/muse-ember",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.24487499999999998,
+    "p50_seconds": 1.3324969170498662,
+    "usd_total": 0.0009795
+   },
+   {
+    "model": "mistralai/ministral-8b-2512",
+    "primary": 0.75,
+    "balanced_accuracy": 0.75,
+    "accepts_supported": 1,
+    "rejects_unsupported": 0.5,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.07046249999999998,
+    "p50_seconds": 0.5160675414954312,
+    "usd_total": 0.00028184999999999994
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.08286525,
+    "p50_seconds": 0.5751383120077662,
+    "usd_total": 0.000331461
+   },
+   {
+    "model": "anthropic/claude-sonnet-5.5",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 1.746,
+    "p50_seconds": 1.1598433334729634,
+    "usd_total": 0.006984
+   },
+   {
+    "model": "openai/gpt-6.2-sol",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 1.0555,
+    "p50_seconds": 1.0539144789217971,
+    "usd_total": 0.004222
+   },
+   {
+    "model": "google/gemini-4-neon",
+    "primary": 1.0,
+    "balanced_accuracy": 1.0,
+    "accepts_supported": 1,
+    "rejects_unsupported": 1,
+    "n": 4,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 4.712249999999999,
+    "p50_seconds": 4.59669491648674,
+    "usd_total": 0.018848999999999998
+   }
+  ],
+  "reader": [
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0,
+    "panel_faithful": 0,
+    "panel_useful": 1,
+    "primary": 0.5,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.26639999999999997,
+    "p50_seconds": 1.9525970204849727,
+    "usd_total": 0.0010655999999999999
+   },
+   {
+    "model": "upstage/solar-mini-4-5",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0,
+    "panel_faithful": 0,
+    "panel_useful": 1,
+    "primary": 0.5,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.0186,
+    "p50_seconds": 1.5448035414447077,
+    "usd_total": 7.439999999999999e-05
+   },
+   {
+    "model": "qwen/qwen3.5-9b",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0,
+    "panel_faithful": 1,
+    "panel_useful": 1,
+    "primary": 0.75,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.18632374999999998,
+    "p50_seconds": 1.5590363960363902,
+    "usd_total": 0.0007452949999999999
+   },
+   {
+    "model": "thinkingmachines/inkling-2-mini",
+    "quote_verified": 1,
+    "flags_unrelated_source": 1,
+    "panel_faithful": 0.5,
+    "panel_useful": 1,
+    "primary": 0.875,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.28789499999999996,
+    "p50_seconds": 11.060872188012581,
+    "usd_total": 0.00115158
+   },
+   {
+    "model": "openai/gpt-5.4-nano",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0.5,
+    "panel_faithful": 1,
+    "panel_useful": 1,
+    "primary": 0.875,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.349,
+    "p50_seconds": 1.4479653329472058,
+    "usd_total": 0.0013959999999999999
+   },
+   {
+    "model": "google/gemini-3.1-flash-lite",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0,
+    "panel_faithful": 1,
+    "panel_useful": 1,
+    "primary": 0.75,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.5661875000000001,
+    "p50_seconds": 1.348988687444944,
+    "usd_total": 0.0022647500000000003
+   },
+   {
+    "model": "meta/muse-ember",
+    "quote_verified": 0.5,
+    "flags_unrelated_source": 0.5,
+    "panel_faithful": 0.5,
+    "panel_useful": 0.5,
+    "primary": 0.5,
+    "n": 8,
+    "calls": 4,
+    "failures": 1,
+    "usd_per_1k_calls": 0.692975,
+    "p50_seconds": 4.711388770490885,
+    "usd_total": 0.0027719
+   },
+   {
+    "model": "mistralai/ministral-8b-2512",
+    "quote_verified": 1,
+    "flags_unrelated_source": 0.5,
+    "panel_faithful": 0.5,
+    "panel_useful": 0.5,
+    "primary": 0.625,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.27986249999999996,
+    "p50_seconds": 5.114746395556722,
+    "usd_total": 0.00111945
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "quote_verified": 1,
+    "flags_unrelated_source": 1,
+    "panel_faithful": 0,
+    "panel_useful": 1,
+    "primary": 0.75,
+    "n": 8,
+    "calls": 4,
+    "failures": 0,
+    "usd_per_1k_calls": 0.4107285,
+    "p50_seconds": 2.3835756460321136,
+    "usd_total": 0.001642914
+   }
+  ]
+ },
+ "calls": [
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "2 - Partially answerable"
+   },
+   "input_tokens": 779,
+   "output_tokens": 77,
+   "seconds": 0.4346887079300359,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 739,
+   "output_tokens": 75,
+   "seconds": 0.4464382919250056,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "2 - Partially answerable"
+   },
+   "input_tokens": 779,
+   "output_tokens": 77,
+   "seconds": 0.4455840000882745,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 736,
+   "output_tokens": 78,
+   "seconds": 0.45245291595347226,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 776,
+   "output_tokens": 75,
+   "seconds": 0.4444659589789808,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 736,
+   "output_tokens": 78,
+   "seconds": 0.4512752500595525,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 718,
+   "output_tokens": 1,
+   "seconds": 0.4932940830476582,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 681,
+   "output_tokens": 1,
+   "seconds": 0.533233292051591,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 718,
+   "output_tokens": 1,
+   "seconds": 0.7228525830432773,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 682,
+   "output_tokens": 1,
+   "seconds": 0.6655439590103924,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 719,
+   "output_tokens": 1,
+   "seconds": 0.6725530410185456,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 682,
+   "output_tokens": 1,
+   "seconds": 0.6512476669158787,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "2 - Partially answerable"
+   },
+   "input_tokens": 868,
+   "output_tokens": 18,
+   "seconds": 1.0252062499057502,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 838,
+   "output_tokens": 18,
+   "seconds": 1.1886790830176324,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "2 - Partially answerable"
+   },
+   "input_tokens": 868,
+   "output_tokens": 346,
+   "seconds": 2.61580337502528,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 831,
+   "output_tokens": 290,
+   "seconds": 2.5399775000987574,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 861,
+   "output_tokens": 18,
+   "seconds": 0.995490749948658,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 831,
+   "output_tokens": 21,
+   "seconds": 1.167472291039303,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 688,
+   "output_tokens": 29,
+   "seconds": 0.6060990419937298,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 630,
+   "output_tokens": 25,
+   "seconds": 0.571087499964051,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 688,
+   "output_tokens": 29,
+   "seconds": 1.1640089589636773,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 632,
+   "output_tokens": 29,
+   "seconds": 1.2889765420695767,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 690,
+   "output_tokens": 25,
+   "seconds": 0.7824145830236375,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 632,
+   "output_tokens": 29,
+   "seconds": 1.1780350420158356,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 708,
+   "output_tokens": 34,
+   "seconds": 0.5436771250097081,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 671,
+   "output_tokens": 30,
+   "seconds": 0.6043723749462515,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 708,
+   "output_tokens": 34,
+   "seconds": 1.1259738750522956,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 672,
+   "output_tokens": 34,
+   "seconds": 1.1221800830680877,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 709,
+   "output_tokens": 30,
+   "seconds": 0.38970804202836007,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 672,
+   "output_tokens": 34,
+   "seconds": 0.9534643340157345,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 774,
+   "output_tokens": 478,
+   "seconds": 9.0979512919439,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 759,
+   "output_tokens": 140,
+   "seconds": 2.895775374956429,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 774,
+   "output_tokens": 1048,
+   "seconds": 18.65018474997487,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 759,
+   "output_tokens": 344,
+   "seconds": 6.383104542037472,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 774,
+   "output_tokens": 154,
+   "seconds": 3.401716749998741,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 546,
+   "output_tokens": 303,
+   "seconds": 1.080918167019263,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 449,
+   "output_tokens": 25,
+   "seconds": 0.702940791961737,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 421,
+   "output_tokens": 22,
+   "seconds": 0.7093811669619754,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 449,
+   "output_tokens": 25,
+   "seconds": 0.6870770839741454,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 423,
+   "output_tokens": 25,
+   "seconds": 0.7309249999234453,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 451,
+   "output_tokens": 22,
+   "seconds": 0.7582972910022363,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 423,
+   "output_tokens": 25,
+   "seconds": 0.6469266249332577,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 431,
+   "output_tokens": 23,
+   "seconds": 0.8364128329558298,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 384,
+   "output_tokens": 19,
+   "seconds": 0.8388760419329628,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 431,
+   "output_tokens": 23,
+   "seconds": 0.8687977499794215,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 385,
+   "output_tokens": 23,
+   "seconds": 0.9038982499623671,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 432,
+   "output_tokens": 19,
+   "seconds": 0.5562032500747591,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 385,
+   "output_tokens": 23,
+   "seconds": 0.8261120000388473,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 889,
+   "output_tokens": 600,
+   "seconds": 2.3913453329587355,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 857,
+   "output_tokens": 504,
+   "seconds": 1.5114152920432389,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 889,
+   "output_tokens": 1205,
+   "seconds": 3.581670540967025,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 859,
+   "output_tokens": 726,
+   "seconds": 2.3879589170683175,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 891,
+   "output_tokens": 575,
+   "seconds": 2.14521099999547,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 859,
+   "output_tokens": 684,
+   "seconds": 2.4314401251031086,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 498,
+   "output_tokens": 19,
+   "seconds": 1.0996660840464756,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 444,
+   "output_tokens": 15,
+   "seconds": 0.6096228749956936,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 498,
+   "output_tokens": 19,
+   "seconds": 0.5208110419334844,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 445,
+   "output_tokens": 19,
+   "seconds": 0.7090715829981491,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "1 - Relevant but insufficient evidence"
+   },
+   "input_tokens": 499,
+   "output_tokens": 17,
+   "seconds": 0.6293084169737995,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 445,
+   "output_tokens": 19,
+   "seconds": 1.0315423749852926,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 702,
+   "output_tokens": 243,
+   "seconds": 1.3933615840505809,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 664,
+   "output_tokens": 69,
+   "seconds": 0.514563792035915,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "2 - Partially answerable"
+   },
+   "input_tokens": 702,
+   "output_tokens": 195,
+   "seconds": 1.1819456670200452,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 664,
+   "output_tokens": 173,
+   "seconds": 0.8721939579118043,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 704,
+   "output_tokens": 96,
+   "seconds": 0.938815708970651,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 664,
+   "output_tokens": 115,
+   "seconds": 0.8102466249838471,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 868,
+   "output_tokens": 21,
+   "seconds": 0.9972281249938533,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 838,
+   "output_tokens": 18,
+   "seconds": 0.6984782500658184,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 868,
+   "output_tokens": 21,
+   "seconds": 0.9758705410640687,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 831,
+   "output_tokens": 21,
+   "seconds": 1.065786708961241,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 861,
+   "output_tokens": 18,
+   "seconds": 0.9756107499124482,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 831,
+   "output_tokens": 21,
+   "seconds": 1.1593125419458374,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 461,
+   "output_tokens": 55,
+   "seconds": 2.0672625419683754,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 433,
+   "output_tokens": 34,
+   "seconds": 1.3139832499437034,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 461,
+   "output_tokens": 54,
+   "seconds": 1.4750609160400927,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 435,
+   "output_tokens": 58,
+   "seconds": 1.421168667031452,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 463,
+   "output_tokens": 22,
+   "seconds": 1.1375477090477943,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 435,
+   "output_tokens": 51,
+   "seconds": 1.4780587500426918,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "alphafold|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 515,
+   "output_tokens": 1068,
+   "seconds": 11.489551958977245,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "alphafold|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 465,
+   "output_tokens": 165,
+   "seconds": 2.3377382080070674,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "alphafold|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 515,
+   "output_tokens": 1242,
+   "seconds": 11.548832625034265,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "crispr|own",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 466,
+   "output_tokens": 442,
+   "seconds": 5.824758959002793,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "crispr|partner",
+   "output": {
+    "score": "0 - Irrelevant"
+   },
+   "input_tokens": 516,
+   "output_tokens": 132,
+   "seconds": 4.428643750026822,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "grade",
+   "item": "crispr|off",
+   "output": {
+    "score": "3 - Fully answerable from this source"
+   },
+   "input_tokens": 466,
+   "output_tokens": 606,
+   "seconds": 7.509634166955948,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 684,
+   "output_tokens": 23,
+   "seconds": 0.21123912499751896,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 688,
+   "output_tokens": 23,
+   "seconds": 0.20937054103706032,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 624,
+   "output_tokens": 1,
+   "seconds": 0.5266397499945015,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 627,
+   "output_tokens": 1,
+   "seconds": 0.5300282500684261,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 846,
+   "output_tokens": 182,
+   "seconds": 1.7761135840555653,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 854,
+   "output_tokens": 12,
+   "seconds": 0.8334189580054954,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 675,
+   "output_tokens": 24,
+   "seconds": 1.195806875010021,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 678,
+   "output_tokens": 24,
+   "seconds": 1.048891165992245,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 698,
+   "output_tokens": 30,
+   "seconds": 0.3628603749675676,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 701,
+   "output_tokens": 30,
+   "seconds": 0.39231033297255635,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 754,
+   "output_tokens": 244,
+   "seconds": 4.521591083030216,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 757,
+   "output_tokens": 255,
+   "seconds": 5.082221208023839,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 436,
+   "output_tokens": 21,
+   "seconds": 0.8030268750153482,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 439,
+   "output_tokens": 21,
+   "seconds": 0.7208195839775726,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 427,
+   "output_tokens": 16,
+   "seconds": 0.6874516250099987,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 429,
+   "output_tokens": 16,
+   "seconds": 0.7303726250538602,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 878,
+   "output_tokens": 755,
+   "seconds": 3.1722838749410585,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 881,
+   "output_tokens": 408,
+   "seconds": 1.9268823330057785,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 484,
+   "output_tokens": 14,
+   "seconds": 0.6410464169457555,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 487,
+   "output_tokens": 14,
+   "seconds": 0.5231380420736969,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 693,
+   "output_tokens": 375,
+   "seconds": 1.0570469590602443,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 696,
+   "output_tokens": 111,
+   "seconds": 0.9252929160138592,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 846,
+   "output_tokens": 12,
+   "seconds": 0.9036416669841856,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 854,
+   "output_tokens": 12,
+   "seconds": 1.0895337919937447,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 446,
+   "output_tokens": 21,
+   "seconds": 1.227690999978222,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 449,
+   "output_tokens": 21,
+   "seconds": 1.0699229160090908,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "gate",
+   "item": "0",
+   "output": {
+    "needs_literature": false
+   },
+   "input_tokens": 493,
+   "output_tokens": 403,
+   "seconds": 4.873311666073278,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "gate",
+   "item": "1",
+   "output": {
+    "needs_literature": true
+   },
+   "input_tokens": 495,
+   "output_tokens": 207,
+   "seconds": 3.981232749996707,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 705,
+   "output_tokens": 20,
+   "seconds": 0.22144345799461007,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 706,
+   "output_tokens": 20,
+   "seconds": 0.23640495899599046,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 647,
+   "output_tokens": 20,
+   "seconds": 0.2193190410034731,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 647,
+   "output_tokens": 20,
+   "seconds": 0.24643975007347763,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 641,
+   "output_tokens": 1,
+   "seconds": 0.5344226669985801,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 642,
+   "output_tokens": 1,
+   "seconds": 0.47737212502397597,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 590,
+   "output_tokens": 1,
+   "seconds": 0.3756115830037743,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 590,
+   "output_tokens": 1,
+   "seconds": 0.2984805830055848,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 860,
+   "output_tokens": 9,
+   "seconds": 0.746831541066058,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 860,
+   "output_tokens": 9,
+   "seconds": 1.1107856660382822,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 796,
+   "output_tokens": 9,
+   "seconds": 1.1459101249929518,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 796,
+   "output_tokens": 9,
+   "seconds": 1.0974834160879254,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 687,
+   "output_tokens": 22,
+   "seconds": 0.5119876249227673,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 688,
+   "output_tokens": 22,
+   "seconds": 1.0906517910771072,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 617,
+   "output_tokens": 22,
+   "seconds": 1.047692625084892,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 617,
+   "output_tokens": 22,
+   "seconds": 1.0551778340013698,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 708,
+   "output_tokens": 27,
+   "seconds": 0.6152432919479907,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 709,
+   "output_tokens": 27,
+   "seconds": 0.6219172920100391,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 657,
+   "output_tokens": 27,
+   "seconds": 0.4196944999275729,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 657,
+   "output_tokens": 27,
+   "seconds": 0.5397737920284271,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 553,
+   "output_tokens": 143,
+   "seconds": 0.7211789999855682,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 554,
+   "output_tokens": 405,
+   "seconds": 23.036633084062487,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 525,
+   "output_tokens": 336,
+   "seconds": 18.718869583914056,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 525,
+   "output_tokens": 232,
+   "seconds": 15.509038707939908,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 448,
+   "output_tokens": 18,
+   "seconds": 0.687142749899067,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 449,
+   "output_tokens": 18,
+   "seconds": 0.683696374995634,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 407,
+   "output_tokens": 18,
+   "seconds": 0.6980390000389889,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 407,
+   "output_tokens": 18,
+   "seconds": 0.612200207891874,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 441,
+   "output_tokens": 14,
+   "seconds": 0.9464186659315601,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 442,
+   "output_tokens": 14,
+   "seconds": 0.7144611249677837,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 381,
+   "output_tokens": 14,
+   "seconds": 0.7564132910920307,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 381,
+   "output_tokens": 14,
+   "seconds": 0.7495482909725979,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 885,
+   "output_tokens": 298,
+   "seconds": 1.2126546250656247,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 886,
+   "output_tokens": 370,
+   "seconds": 1.4248247500509024,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 842,
+   "output_tokens": 238,
+   "seconds": 1.24016908404883,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 842,
+   "output_tokens": 362,
+   "seconds": 1.7983763749944046,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 494,
+   "output_tokens": 10,
+   "seconds": 0.6199282919988036,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 495,
+   "output_tokens": 10,
+   "seconds": 0.5860628749942407,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 425,
+   "output_tokens": 10,
+   "seconds": 0.3502810000209138,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 425,
+   "output_tokens": 10,
+   "seconds": 0.44607220799662173,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 700,
+   "output_tokens": 83,
+   "seconds": 0.9188869170611724,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 701,
+   "output_tokens": 91,
+   "seconds": 0.568949208012782,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 648,
+   "output_tokens": 67,
+   "seconds": 0.4881753749214113,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 648,
+   "output_tokens": 101,
+   "seconds": 0.5813274160027504,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 860,
+   "output_tokens": 9,
+   "seconds": 1.186164499958977,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 860,
+   "output_tokens": 9,
+   "seconds": 1.2348514579935,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 796,
+   "output_tokens": 9,
+   "seconds": 1.1335221669869497,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 796,
+   "output_tokens": 9,
+   "seconds": 1.1210759580135345,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 458,
+   "output_tokens": 18,
+   "seconds": 1.0206445408985019,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 459,
+   "output_tokens": 18,
+   "seconds": 1.366586041986011,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 417,
+   "output_tokens": 18,
+   "seconds": 1.0871844169450924,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 417,
+   "output_tokens": 18,
+   "seconds": 0.8913545829709619,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "judge",
+   "item": "alphafold|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 507,
+   "output_tokens": 210,
+   "seconds": 4.8731308749411255,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "judge",
+   "item": "alphafold|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 508,
+   "output_tokens": 214,
+   "seconds": 4.320258958032355,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "judge",
+   "item": "crispr|supported",
+   "output": {
+    "supported": true
+   },
+   "input_tokens": 444,
+   "output_tokens": 273,
+   "seconds": 5.468282375019044,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "judge",
+   "item": "crispr|unsupported",
+   "output": {
+    "supported": false
+   },
+   "input_tokens": 444,
+   "output_tokens": 179,
+   "seconds": 2.7127529170829803,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "The AlphaFold paper reports that its redesigned model was validated at CASP14, where it achieved accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods, reaching atomic accuracy even when no similar structure is known. This answers the reader's question about accuracy relative to experimental structures, though the source is not about the dual-RNA Cas9 paper itself and is only tangentially related to the main paper.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 1498,
+   "output_tokens": 200,
+   "seconds": 1.8042077498976141,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "background",
+    "finding": "The AlphaFold paper reports that its redesigned model was validated in CASP14 and achieved accuracy competitive with experimental structures in a majority of cases, greatly outperforming other methods. It claims atomic accuracy even when no similar structure is known, though the abstract does not give a specific numerical accuracy figure. This is a general accuracy statement, not a measurement tied to the dual-RNA Cas9 paper's own proteins.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 1498,
+   "output_tokens": 201,
+   "seconds": 1.685188208008185,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source describes how Cas9 cuts target DNA and is guided to it: a dual-RNA structure (crRNA base-paired to tracrRNA) directs Cas9 to make double-stranded breaks at sites complementary to the crRNA guide sequence. The HNH domain cleaves the complementary strand and the RuvC-like domain cleaves the noncomplementary strand. The main paper concerns AlphaFold protein structure prediction and does not address Cas9, so this source is only tangentially related to the reader's question.",
+    "quote": "the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand"
+   },
+   "input_tokens": 1440,
+   "output_tokens": 251,
+   "seconds": 2.1009862910723314,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "background",
+    "finding": "The source shows that in a subset of CRISPR/Cas systems, a two-RNA structure (mature crRNA base-paired to tracrRNA) directs Cas9 to introduce double-stranded breaks in target DNA. Cas9's HNH nuclease domain cleaves the strand complementary to the crRNA guide sequence, while its RuvC-like domain cleaves the noncomplementary strand. The dual RNA can be engineered as a single chimeric RNA that still directs sequence-specific cleavage. The main AlphaFold paper does not discuss Cas9, so this is only tangentially related.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"
+   },
+   "input_tokens": 1440,
+   "output_tokens": 304,
+   "seconds": 2.4411841250257567,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "supports",
+    "finding": "This source reports that AlphaFold predicted protein structures with \"atomic accuracy\" on a large scale, evaluated in CASP14, where its performance was \"competitive with experimental structures in a majority of cases\" and \"greatly outperforming other methods.\" It frames experimentally determined structures (~100,000 unique proteins) as the gold-standard benchmark against which predictions are validated, and notes structural coverage remains limited by experimental effort. This helps answer the accuracy question only at the level of CASP14 benchmark performance; it does not provide a quantitative per-residue accuracy figure or a direct statement of how predictions compare with specific experimental structures.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1054,
+   "output_tokens": 190,
+   "seconds": 1.6603124169632792,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "background",
+    "finding": "AlphaFold's predictions reach atomic accuracy comparable to experimentally determined structures in a majority of cases, even without similar known structures, and greatly outperform other methods in CASP14. This addresses how accurate computational predictions are relative to experimental structures.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1054,
+   "output_tokens": 110,
+   "seconds": 1.429294665926136,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "CRISPR/Cas9 acts as a programmable double-stranded DNA endonuclease: a mature crRNA base-paired with trans-activating crRNA (tracrRNA) forms a two-RNA structure that guides Cas9 to target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand while the RuvC-like domain cleaves the noncomplementary strand. An engineered single RNA chimera (dual-tracrRNA:crRNA) also directs sequence-specific dsDNA cleavage. This explains both the targeting mechanism and the two-domain cutting chemistry, and it supports the main paper's underlying point that Cas9's programmable, structure-guided DNA cleavage is distinct from AlphaFold's structure-prediction task.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1032,
+   "output_tokens": 279,
+   "seconds": 1.8665559999644756,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "background",
+    "finding": "CRISPR-Cas9 uses two RNAs\u2014a crRNA base-paired to tracrRNA\u2014to guide the Cas9 endonuclease to a specific DNA sequence. The dual-RNA complex directs Cas9 to introduce double-stranded breaks in target DNA at sites complementary to the crRNA-guide sequence. Cleavage is carried out by two separate nuclease domains: the HNH domain cleaves the strand complementary to the crRNA, while the RuvC-like domain cleaves the noncomplementary strand. Engineering the dual RNAs as a single RNA chimera also directs sequence-specific Cas9 dsDNA cleavage. This supports the paper's claim that Cas9 can be reprogrammed with a guide RNA, but it is about bacterial immunity and genome editing, not protein structure prediction.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"
+   },
+   "input_tokens": 1032,
+   "output_tokens": 238,
+   "seconds": 1.0579591250279918,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "The paper states that AlphaFold is a computational method that can regularly predict protein structures with atomic accuracy, even without similar known structures. It was validated in CASP14, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods. This provides context on the accuracy of AlphaFold predictions relative to experimental structures.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 2414,
+   "output_tokens": 312,
+   "seconds": 1.5810616670642048,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "background",
+    "finding": "The source states that AlphaFold was validated in CASP14 and demonstrated accuracy competitive with experimental structures in a majority of cases. It claims to be the first computational method that can regularly predict protein structures with atomic accuracy even when no similar structure is known, greatly outperforming other existing methods which previously fell far short of atomic accuracy.",
+    "quote": "We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14), demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 2459,
+   "output_tokens": 387,
+   "seconds": 1.6791612079832703,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "The paper explains that Cas9 is guided to target DNA sites by a dual-RNA structure formed by the base-pairing of mature crRNA and trans-activating crRNA (tracrRNA). Once at the site complementary to the crRNA-guide sequence, Cas9 uses two distinct nuclease domains to cut the DNA: the HNH domain cleaves the strand complementary to the guide RNA, while the RuvC-like domain cleaves the non-complementary strand.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1077,
+   "output_tokens": 235,
+   "seconds": 1.5370111250085756,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "background",
+    "finding": "The paper explains that the Cas9 protein is guided to specific DNA sites by a dual-RNA structure formed by CRISPR RNA (crRNA) and trans-activating crRNA (tracrRNA). Once guided, Cas9 cleaves the target DNA: its HNH domain cuts the strand complementary to the crRNA guide, while its RuvC-like domain cuts the non-complementary strand. This mechanism of site-specific DNA cleavage guided by RNA is fundamental background for understanding programmable genome editing tools like CRISPR-Cas9.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1077,
+   "output_tokens": 250,
+   "seconds": 1.3463995829224586,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "AlphaFold was validated in the challenging CASP14 and demonstrated accuracy competitive with experimental structures in a majority of cases, achieving atomic accuracy even when no similar structure is known, greatly outperforming other methods. The source calls this the first computational method that can regularly predict protein structures with atomic accuracy under those conditions.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 2733,
+   "output_tokens": 1193,
+   "seconds": 18.198127332958393,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "AlphaFold is described as the first computational method that can regularly predict protein structures with atomic accuracy even when no similar structure is known; in CASP14 it demonstrated accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1200,
+   "output_tokens": 523,
+   "seconds": 10.269409208092839,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "Cas9 is guided to a target site by a dual-RNA structure: a mature crRNA base-paired to tracrRNA (or an engineered single-RNA chimera), and at sites complementary to the crRNA-guide sequence it introduces a double-stranded break. The Cas9 HNH nuclease domain cleaves the complementary strand, while the Cas9 RuvC-like domain cleaves the noncomplementary strand. This is about CRISPR/Cas9 programmable DNA cleavage, not the AlphaFold protein structure-prediction topic of the main paper.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA"
+   },
+   "input_tokens": 958,
+   "output_tokens": 757,
+   "seconds": 10.879104792024009,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "Cas9 is guided by a two-RNA structure: the mature crRNA base-paired to tracrRNA (trans-activating crRNA), which can be engineered as a single RNA chimera, directs Cas9 to introduce double-stranded breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, while the Cas9 RuvC-like domain cleaves the noncomplementary strand. This CRISPR mechanism is not discussed in the AlphaFold protein-structure-prediction paper.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 958,
+   "output_tokens": 863,
+   "seconds": 11.242639584001154,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "supports",
+    "finding": "The paper states that AlphaFold was validated in CASP14 and achieved \u201caccuracy competitive with experimental structures in a majority of cases,\u201d and \u201cgreatly outperforming other methods.\u201d This directly addresses the question by claiming high predictive accuracy relative to experimentally determined protein structures, including cases without similar templates.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 807,
+   "output_tokens": 101,
+   "seconds": 1.0924549580086023,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "supports",
+    "finding": "The source states that AlphaFold, validated in CASP14, can \u201cregularly\u201d predict protein structures with \u201catomic accuracy\u201d even when no similar structure is known. It also claims accuracy that is competitive with experimentally determined structures for a majority of cases, and that it greatly outperforms other methods. This directly addresses how accurate AlphaFold predictions are relative to experiments.",
+    "quote": "We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 807,
+   "output_tokens": 150,
+   "seconds": 1.3861746249021962,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "The source explains that Cas9 is guided to its target by a CRISPR RNA complex: the mature crRNA base-paired to tracrRNA forms a two-RNA structure that directs Cas9 to introduce double-stranded breaks in target DNA. It further specifies the cleavage mechanism: at crRNA-complementary sites, the Cas9 HNH nuclease domain cleaves the complementary strand, while the Cas9 RuvC-like domain cleaves the noncomplementary strand. It also notes that engineering the dual-RNA into a single chimera can direct sequence-specific Cas9 dsDNA cleavage.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 783,
+   "output_tokens": 186,
+   "seconds": 1.5746650410583243,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source describes how Cas9 is guided and where it cuts DNA: a mature crRNA base-paired with tracrRNA forms a two-RNA structure that directs Cas9 to introduce double-stranded breaks at sites complementary to the crRNA-guide sequence. It also specifies the cleavage mechanism: the Cas9 HNH nuclease domain cleaves the complementary strand, while the Cas9 RuvC-like domain cleaves the noncomplementary strand. It does not relate to the main paper about AlphaFold protein structure prediction.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 783,
+   "output_tokens": 171,
+   "seconds": 1.5097560409922153,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "AlphaFold is a computational method capable of predicting three-dimensional protein structures from amino acid sequences with atomic accuracy. Validated in the CASP14 competition, the model demonstrates performance levels competitive with experimentally determined structures, representing a significant advancement over previous computational methods that lacked atomic precision, especially when homologous structures were unavailable.",
+    "quote": "we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known... demonstrating accuracy competitive with experimental structures in a majority of cases"
+   },
+   "input_tokens": 786,
+   "output_tokens": 126,
+   "seconds": 1.35292270896025,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "extends",
+    "finding": "AlphaFold is a computational method that achieves atomic-level accuracy in protein structure prediction, often performing at a level comparable to experimentally determined structures. It consistently outperforms previous computational approaches, even when no homologous protein structure is available to use as a template. This breakthrough addresses a long-standing challenge in structural biology where experimental determination of structures is time-consuming and labor-intensive.",
+    "quote": "Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known."
+   },
+   "input_tokens": 1723,
+   "output_tokens": 271,
+   "seconds": 2.3263504579663277,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "Cas9 functions as an endonuclease that creates double-stranded breaks in DNA. It is guided to a specific target site by a two-RNA structure composed of crRNA and tracrRNA. The crRNA contains a guide sequence that base-pairs with the target DNA. Once positioned, Cas9 uses two distinct nuclease domains to cleave the DNA: the HNH domain cuts the complementary strand, and the RuvC-like domain cuts the non-complementary strand. This dual-RNA system can be engineered as a single RNA chimera to program site-specific cleavage.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 761,
+   "output_tokens": 234,
+   "seconds": 1.3450546659296378,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "background",
+    "finding": "The Cas9 protein is directed to specific DNA sites by a dual-RNA structure consisting of a CRISPR RNA (crRNA) base-paired with a trans-activating crRNA (tracrRNA). Once guided to the complementary target sequence, Cas9 acts as an endonuclease: its HNH nuclease domain cuts the complementary DNA strand, while its RuvC-like domain cuts the noncomplementary strand, resulting in a double-stranded break.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA. At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 761,
+   "output_tokens": 207,
+   "seconds": 1.34291150001809,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "In CASP14 validation, AlphaFold demonstrated accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods. The paper presents it as a method that can regularly predict protein structures with atomic accuracy even when no similar structure is known.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods."
+   },
+   "input_tokens": 1264,
+   "output_tokens": 1500,
+   "seconds": 4.062493750010617,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "background",
+    "finding": "AlphaFold, validated in CASP14, demonstrated accuracy competitive with experimentally determined structures in a majority of cases, greatly outperforming other methods, and was described as the first computational method to regularly predict protein structures with atomic accuracy even when no similar structure is known.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1264,
+   "output_tokens": 1401,
+   "seconds": 4.505248915986158,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 5.172320917015895,
+   "error": "OutputTokenLimitExceeded: Model token limit (2048) exceeded before any response was generated. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit."
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "Cas9 is directed by a dual RNA: mature crRNA base-paired to tracrRNA forms a two-RNA structure that guides Cas9 to DNA complementary to the crRNA-guide sequence. It makes double-stranded breaks there: the HNH domain cleaves the complementary strand and the RuvC-like domain cleaves the noncomplementary strand. An engineered single RNA chimera can also direct Cas9. This is unrelated to the main paper's AlphaFold protein-structure claims.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1241,
+   "output_tokens": 1889,
+   "seconds": 4.917528624995612,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source paper focuses on AlphaFold's ability to predict protein structures with atomic accuracy, particularly in challenging cases, but it does not provide a direct comparison with experimentally determined structures in the context of the main paper's topic.",
+    "quote": "Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known."
+   },
+   "input_tokens": 1910,
+   "output_tokens": 227,
+   "seconds": 4.775908458046615,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source paper does not directly address the accuracy of AlphaFold's predictions compared to experimentally determined structures in a quantitative or comparative manner. It focuses on AlphaFold's ability to achieve atomic accuracy and its performance in CASP14, but does not provide specific metrics like RMSD or direct comparisons to experimentally solved structures.",
+    "quote": "Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known."
+   },
+   "input_tokens": 1912,
+   "output_tokens": 249,
+   "seconds": 5.4535843330668285,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "background",
+    "finding": "The source explains that Cas9 is guided to its target DNA site by a dual-RNA structure composed of CRISPR RNA (crRNA) and trans-activating crRNA (tracrRNA). The crRNA contains a guide sequence complementary to the target DNA, directing Cas9 to the correct location. Once bound, Cas9\u2019s nuclease domains (HNH and RuvC-like) cleave the complementary and noncomplementary DNA strands, respectively, creating a double-stranded break.",
+    "quote": "the mature crRNA ... forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA."
+   },
+   "input_tokens": 853,
+   "output_tokens": 150,
+   "seconds": 3.076597792096436,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "background",
+    "finding": "The source explains that Cas9 uses a dual-RNA guide (crRNA paired with tracrRNA) to target DNA. The crRNA\u2019s sequence determines specificity by binding complementary DNA, while Cas9\u2019s nuclease domains (HNH and RuvC-like) cleave the target strands.",
+    "quote": "the mature crRNA that is base-paired to trans-activating crRNA (tracrRNA) forms a two-RNA structure that directs the CRISPR-associated protein Cas9 to introduce double-stranded (ds) breaks in target DNA."
+   },
+   "input_tokens": 1881,
+   "output_tokens": 281,
+   "seconds": 6.388680374948308,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "reader",
+   "item": "alphafold|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source is the AlphaFold paper, whose topic (protein structure prediction) does not intersect the main paper's claims about CRISPR/Cas9 dual-RNA-guided DNA cleavage. It does help answer the reader's question on accuracy: the authors report that existing methods \"fall far short of atomic accuracy\" especially without a homologous structure, but that their redesigned AlphaFold model, validated in CASP14, achieves atomic accuracy even without a similar known structure and predicts structures with accuracy competitive with experimental structures in a majority of cases, greatly outperforming other methods. So it relates to the reader's question but not to the main paper.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1072,
+   "output_tokens": 700,
+   "seconds": 2.412794667063281,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "reader",
+   "item": "alphafold|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source describes AlphaFold's prediction accuracy, but it has no connection to the main paper, which concerns CRISPR-Cas9 dual-RNA-guided DNA cleavage. On the reader's question: the source states that structural coverage is bottlenecked by the effort to determine structures experimentally, and that prior computational methods fell short of atomic accuracy. It reports AlphaFold as the first method to regularly predict structures with atomic accuracy even without a homologous structure, validated in CASP14 with accuracy competitive with experimental structures in most cases and far exceeding other methods.",
+    "quote": "demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods"
+   },
+   "input_tokens": 1072,
+   "output_tokens": 419,
+   "seconds": 2.3196213750634342,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "reader",
+   "item": "crispr|relevant",
+   "output": {
+    "relation": "unrelated",
+    "finding": "This source answers the reader's question about Cas9 but does not relate to the main paper's AlphaFold claims. It reports that a dual-tracrRNA:crRNA structure directs Cas9 to DNA sites complementary to the crRNA-guide sequence, where the HNH nuclease domain cleaves the complementary strand and the RuvC-like domain cleaves the noncomplementary strand; an engineered single-RNA chimera also directs sequence-specific Cas9 dsDNA cleavage. AlphaFold concerns protein structure prediction, not Cas9 mechanism.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1049,
+   "output_tokens": 748,
+   "seconds": 2.3543566250009462,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "reader",
+   "item": "crispr|off",
+   "output": {
+    "relation": "unrelated",
+    "finding": "The source describes how Cas9 is guided and how it cuts: a mature crRNA base-paired to a tracrRNA forms a two-RNA structure that directs Cas9 to make double-stranded breaks at sites complementary to the crRNA-guide; the HNH domain cleaves the complementary strand and the RuvC-like domain cleaves the noncomplementary strand, and an engineered single RNA chimera also directs sequence-specific cleavage. However, this source says nothing about protein structure prediction, AlphaFold, or neural-network structure modeling, so it does not bear on the main paper's claims.",
+    "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+   },
+   "input_tokens": 1049,
+   "output_tokens": 649,
+   "seconds": 2.7367638329742476,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 1033,
+   "output_tokens": 250,
+   "seconds": 2.565681583015248,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 550,
+   "output_tokens": 24,
+   "seconds": 1.2745948750525713,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 612,
+   "output_tokens": 802,
+   "seconds": 7.776290875044651,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": false
+   },
+   "input_tokens": 974,
+   "output_tokens": 16,
+   "seconds": 0.9370017079636455,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 518,
+   "output_tokens": 24,
+   "seconds": 1.401214582961984,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "anthropic/claude-haiku-5.5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 557,
+   "output_tokens": 1158,
+   "seconds": 11.36647291702684,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1103,
+   "output_tokens": 436,
+   "seconds": 4.548637416912243,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 587,
+   "output_tokens": 51,
+   "seconds": 1.7253035829635337,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 656,
+   "output_tokens": 1929,
+   "seconds": 17.396875415928662,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 1083,
+   "output_tokens": 16,
+   "seconds": 0.9073123339330778,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 571,
+   "output_tokens": 24,
+   "seconds": 1.3548795839305967,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "upstage/solar-mini-4-5|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 610,
+   "output_tokens": 707,
+   "seconds": 8.092130625038408,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1011,
+   "output_tokens": 16,
+   "seconds": 1.042034790967591,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 531,
+   "output_tokens": 24,
+   "seconds": 1.6203614589758217,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 594,
+   "output_tokens": 519,
+   "seconds": 5.592661291011609,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 961,
+   "output_tokens": 16,
+   "seconds": 1.3889217500109226,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 508,
+   "output_tokens": 24,
+   "seconds": 1.3184218329843134,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "qwen/qwen3.5-9b|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 546,
+   "output_tokens": 710,
+   "seconds": 7.082982000079937,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1003,
+   "output_tokens": 16,
+   "seconds": 0.9594459580257535,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 525,
+   "output_tokens": 24,
+   "seconds": 1.1401045829989016,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 588,
+   "output_tokens": 600,
+   "seconds": 7.684075583936647,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 994,
+   "output_tokens": 16,
+   "seconds": 0.9741612919606268,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 526,
+   "output_tokens": 24,
+   "seconds": 1.2041830419329926,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "thinkingmachines/inkling-2-mini|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 562,
+   "output_tokens": 790,
+   "seconds": 7.286435874993913,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 995,
+   "output_tokens": 16,
+   "seconds": 0.8082395419478416,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 522,
+   "output_tokens": 43,
+   "seconds": 1.9303732920670882,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 585,
+   "output_tokens": 575,
+   "seconds": 5.310931459069252,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1013,
+   "output_tokens": 16,
+   "seconds": 1.2580781249562278,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 533,
+   "output_tokens": 24,
+   "seconds": 1.645995375001803,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "openai/gpt-5.4-nano|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 570,
+   "output_tokens": 677,
+   "seconds": 6.463666292023845,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1011,
+   "output_tokens": 16,
+   "seconds": 0.8534859170904383,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 526,
+   "output_tokens": 57,
+   "seconds": 1.5737981660058722,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 589,
+   "output_tokens": 1495,
+   "seconds": 13.094538250006735,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 996,
+   "output_tokens": 16,
+   "seconds": 1.101152167073451,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 530,
+   "output_tokens": 24,
+   "seconds": 1.2255385420285165,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "google/gemini-3.1-flash-lite|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 567,
+   "output_tokens": 1011,
+   "seconds": 9.18105687503703,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "meta/muse-ember|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 981,
+   "output_tokens": 16,
+   "seconds": 0.9074394999770448,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "meta/muse-ember|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 514,
+   "output_tokens": 24,
+   "seconds": 1.3178182919509709,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "meta/muse-ember|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 576,
+   "output_tokens": 469,
+   "seconds": 5.006204833043739,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": false
+   },
+   "input_tokens": 967,
+   "output_tokens": 16,
+   "seconds": 0.8996467500692233,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": false
+   },
+   "input_tokens": 508,
+   "output_tokens": 106,
+   "seconds": 2.7724202920217067,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": false
+   },
+   "input_tokens": 572,
+   "output_tokens": 452,
+   "seconds": 5.839951083064079,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 967,
+   "output_tokens": 16,
+   "seconds": 0.7889495410490781,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 513,
+   "output_tokens": 24,
+   "seconds": 1.3778885829960927,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "mistralai/ministral-8b-2512|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 548,
+   "output_tokens": 890,
+   "seconds": 8.169640667038038,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|alphafold",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 1105,
+   "output_tokens": 287,
+   "seconds": 3.609795833006501,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|alphafold",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 593,
+   "output_tokens": 24,
+   "seconds": 1.064315791008994,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|alphafold",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 18.77115687506739,
+   "error": "OutputTokenLimitExceeded: Model token limit (2048) exceeded before any response was generated. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit."
+  },
+  {
+   "model": "anthropic/claude-sonnet-5.5",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|crispr",
+   "output": {
+    "faithful": true,
+    "useful": true
+   },
+   "input_tokens": 997,
+   "output_tokens": 16,
+   "seconds": 0.9317787080071867,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-6.2-sol",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 518,
+   "output_tokens": 24,
+   "seconds": 1.2229479169473052,
+   "error": null
+  },
+  {
+   "model": "google/gemini-4-neon",
+   "role": "panel",
+   "item": "deepseek/deepseek-v4.1-flash|crispr",
+   "output": {
+    "faithful": false,
+    "useful": true
+   },
+   "input_tokens": 561,
+   "output_tokens": 850,
+   "seconds": 7.802583624958061,
+   "error": null
+  }
+ ]
+}
