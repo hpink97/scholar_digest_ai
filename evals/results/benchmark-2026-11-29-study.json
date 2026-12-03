@@ -1,0 +1,2209 @@
+{
+ "results": {
+  "study": [
+   {
+    "model": "decisions:typesafe/jev-1.14",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.035135625,
+    "p50_seconds": 0.41726272949017584,
+    "usd_total": 0.00056217
+   },
+   {
+    "model": "decisions:scaledown/classify-1",
+    "primary": 0.875,
+    "accuracy": 0.875,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.0317375,
+    "p50_seconds": 0.6750058954930864,
+    "usd_total": 0.0005078
+   },
+   {
+    "model": "anthropic/claude-haiku-5.5",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.13975625,
+    "p50_seconds": 0.8723483540234156,
+    "usd_total": 0.0022361
+   },
+   {
+    "model": "upstage/solar-mini-4-5",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.008170625,
+    "p50_seconds": 1.340715333004482,
+    "usd_total": 0.00013073000000000002
+   },
+   {
+    "model": "qwen/qwen3.5-9b",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.066576875,
+    "p50_seconds": 0.8161198545130901,
+    "usd_total": 0.00106523
+   },
+   {
+    "model": "thinkingmachines/inkling-2-mini",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.0449325,
+    "p50_seconds": 0.9879049374721944,
+    "usd_total": 0.00071892
+   },
+   {
+    "model": "openai/gpt-5.4-nano",
+    "primary": 0.8125,
+    "accuracy": 0.8125,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.12437812499999998,
+    "p50_seconds": 0.8594294374925084,
+    "usd_total": 0.0019900499999999997
+   },
+   {
+    "model": "google/gemini-3.1-flash-lite",
+    "primary": 1,
+    "accuracy": 1,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.14603125,
+    "p50_seconds": 0.9383073124918155,
+    "usd_total": 0.0023365
+   },
+   {
+    "model": "meta/muse-ember",
+    "primary": 0,
+    "accuracy": 0,
+    "n": 16,
+    "calls": 16,
+    "failures": 16,
+    "usd_per_1k_calls": 0.0,
+    "p50_seconds": 0.22900350048439577,
+    "usd_total": 0.0
+   },
+   {
+    "model": "mistralai/ministral-8b-2512",
+    "primary": 0.9375,
+    "accuracy": 0.9375,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.08108437499999999,
+    "p50_seconds": 0.5593140419805422,
+    "usd_total": 0.0012973499999999998
+   },
+   {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "primary": 1,
+    "accuracy": 1,
+    "n": 16,
+    "calls": 16,
+    "failures": 0,
+    "usd_per_1k_calls": 0.0602214375,
+    "p50_seconds": 0.591868229501415,
+    "usd_total": 0.0009635430000000001
+   }
+  ]
+ },
+ "calls": [
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 818,
+   "output_tokens": 115,
+   "seconds": 0.41854608396533877,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 750,
+   "output_tokens": 109,
+   "seconds": 0.4957712080795318,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 1047,
+   "output_tokens": 107,
+   "seconds": 0.41265941702295095,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 1043,
+   "output_tokens": 107,
+   "seconds": 0.43601916695479304,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 727,
+   "output_tokens": 115,
+   "seconds": 0.43332845892291516,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 779,
+   "output_tokens": 115,
+   "seconds": 0.40826662501785904,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 666,
+   "output_tokens": 112,
+   "seconds": 0.4350113329710439,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 702,
+   "output_tokens": 109,
+   "seconds": 0.4064338749740273,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 851,
+   "output_tokens": 112,
+   "seconds": 0.4159793750150129,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 819,
+   "output_tokens": 112,
+   "seconds": 0.4310575000708923,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 905,
+   "output_tokens": 112,
+   "seconds": 0.40548445796594024,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 1050,
+   "output_tokens": 112,
+   "seconds": 0.43138212501071393,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 626,
+   "output_tokens": 110,
+   "seconds": 0.41478037496563047,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 632,
+   "output_tokens": 110,
+   "seconds": 0.4138501250417903,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 1034,
+   "output_tokens": 112,
+   "seconds": 0.41297000006306916,
+   "error": null
+  },
+  {
+   "model": "decisions:typesafe/jev-1.14",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 936,
+   "output_tokens": 109,
+   "seconds": 0.48716729204170406,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 767,
+   "output_tokens": 1,
+   "seconds": 0.7017160409595817,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 704,
+   "output_tokens": 1,
+   "seconds": 0.6729847089154646,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 1001,
+   "output_tokens": 1,
+   "seconds": 0.6582140000537038,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 997,
+   "output_tokens": 1,
+   "seconds": 0.7155933750327677,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 684,
+   "output_tokens": 1,
+   "seconds": 0.7487587080104277,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 740,
+   "output_tokens": 1,
+   "seconds": 0.7439081660704687,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 633,
+   "output_tokens": 1,
+   "seconds": 0.6777890420053154,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 659,
+   "output_tokens": 1,
+   "seconds": 0.6293358750408515,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 813,
+   "output_tokens": 1,
+   "seconds": 0.6764317499473691,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 783,
+   "output_tokens": 1,
+   "seconds": 0.687929791980423,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 870,
+   "output_tokens": 1,
+   "seconds": 0.6735800410388038,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 1005,
+   "output_tokens": 1,
+   "seconds": 0.618262542062439,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 588,
+   "output_tokens": 1,
+   "seconds": 0.5255980829242617,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 594,
+   "output_tokens": 1,
+   "seconds": 0.48525458306539804,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 992,
+   "output_tokens": 1,
+   "seconds": 0.6989074170123786,
+   "error": null
+  },
+  {
+   "model": "decisions:scaledown/classify-1",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 865,
+   "output_tokens": 1,
+   "seconds": 0.640651167021133,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 1164,
+   "output_tokens": 48,
+   "seconds": 1.0142878749174997,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 1083,
+   "output_tokens": 46,
+   "seconds": 0.8633676250465214,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 1476,
+   "output_tokens": 43,
+   "seconds": 0.8959763329476118,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 1415,
+   "output_tokens": 43,
+   "seconds": 0.871573958080262,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 1001,
+   "output_tokens": 48,
+   "seconds": 0.8531305419746786,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 1086,
+   "output_tokens": 48,
+   "seconds": 0.8735046250512823,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 921,
+   "output_tokens": 46,
+   "seconds": 0.8208879580488428,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 948,
+   "output_tokens": 46,
+   "seconds": 0.9020405410556123,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 1146,
+   "output_tokens": 49,
+   "seconds": 0.8652385829482228,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 1148,
+   "output_tokens": 49,
+   "seconds": 0.9479810839984566,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 1245,
+   "output_tokens": 49,
+   "seconds": 0.7672796660335734,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 1481,
+   "output_tokens": 46,
+   "seconds": 0.8874806249514222,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 873,
+   "output_tokens": 47,
+   "seconds": 0.8545245409477502,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 889,
+   "output_tokens": 47,
+   "seconds": 0.815225415979512,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 1395,
+   "output_tokens": 43,
+   "seconds": 0.8731227499665692,
+   "error": null
+  },
+  {
+   "model": "anthropic/claude-haiku-5.5",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 1370,
+   "output_tokens": 46,
+   "seconds": 0.8945978749543428,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 692,
+   "output_tokens": 29,
+   "seconds": 0.7207234160741791,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 610,
+   "output_tokens": 26,
+   "seconds": 1.3260837499983609,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 914,
+   "output_tokens": 24,
+   "seconds": 1.3753478330327198,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 898,
+   "output_tokens": 24,
+   "seconds": 1.3440227910177782,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 603,
+   "output_tokens": 29,
+   "seconds": 0.69142433302477,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 657,
+   "output_tokens": 29,
+   "seconds": 1.369393583969213,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 559,
+   "output_tokens": 26,
+   "seconds": 1.337407874991186,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 564,
+   "output_tokens": 26,
+   "seconds": 1.4089631249662489,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 719,
+   "output_tokens": 29,
+   "seconds": 1.2939433329738677,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 691,
+   "output_tokens": 29,
+   "seconds": 1.398186624981463,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 796,
+   "output_tokens": 29,
+   "seconds": 1.3986764160217717,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 929,
+   "output_tokens": 26,
+   "seconds": 1.3622834580019116,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 505,
+   "output_tokens": 26,
+   "seconds": 1.3333875000244007,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 520,
+   "output_tokens": 26,
+   "seconds": 1.796447959030047,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 913,
+   "output_tokens": 27,
+   "seconds": 1.222623832989484,
+   "error": null
+  },
+  {
+   "model": "upstage/solar-mini-4-5",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 779,
+   "output_tokens": 26,
+   "seconds": 0.6631266669137403,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 713,
+   "output_tokens": 35,
+   "seconds": 1.0719795839395374,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 650,
+   "output_tokens": 31,
+   "seconds": 0.9126919159898534,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 947,
+   "output_tokens": 29,
+   "seconds": 1.005941833020188,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 943,
+   "output_tokens": 29,
+   "seconds": 1.151541959028691,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 630,
+   "output_tokens": 35,
+   "seconds": 1.0933616659604013,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 686,
+   "output_tokens": 31,
+   "seconds": 0.6400507499929518,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 579,
+   "output_tokens": 31,
+   "seconds": 0.6656797919422388,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 605,
+   "output_tokens": 31,
+   "seconds": 0.8745080420048907,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 753,
+   "output_tokens": 26,
+   "seconds": 0.46129266603384167,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 729,
+   "output_tokens": 34,
+   "seconds": 0.8793074589921162,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 816,
+   "output_tokens": 34,
+   "seconds": 0.7212014169199392,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 951,
+   "output_tokens": 34,
+   "seconds": 0.9178749579004943,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 534,
+   "output_tokens": 31,
+   "seconds": 0.5977290830342099,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 534,
+   "output_tokens": 23,
+   "seconds": 0.48437258298508823,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 938,
+   "output_tokens": 32,
+   "seconds": 0.7577316670212895,
+   "error": null
+  },
+  {
+   "model": "qwen/qwen3.5-9b",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 805,
+   "output_tokens": 23,
+   "seconds": 0.48820808401796967,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 567,
+   "output_tokens": 42,
+   "seconds": 1.4061853750608861,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 523,
+   "output_tokens": 37,
+   "seconds": 1.0482407079543918,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 771,
+   "output_tokens": 35,
+   "seconds": 1.1653796250466257,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 778,
+   "output_tokens": 35,
+   "seconds": 0.9091657079989091,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 493,
+   "output_tokens": 40,
+   "seconds": 0.8647042500087991,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 532,
+   "output_tokens": 42,
+   "seconds": 0.8269039589213207,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 437,
+   "output_tokens": 39,
+   "seconds": 0.9804543750360608,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 458,
+   "output_tokens": 42,
+   "seconds": 0.881198332994245,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 604,
+   "output_tokens": 42,
+   "seconds": 0.969115374959074,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 576,
+   "output_tokens": 42,
+   "seconds": 1.9202830829890445,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 653,
+   "output_tokens": 40,
+   "seconds": 0.8176075000083074,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 808,
+   "output_tokens": 42,
+   "seconds": 2.0369982910342515,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 394,
+   "output_tokens": 39,
+   "seconds": 0.9953554999083281,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 393,
+   "output_tokens": 37,
+   "seconds": 0.9379574999911711,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 772,
+   "output_tokens": 40,
+   "seconds": 1.9033194999210536,
+   "error": null
+  },
+  {
+   "model": "thinkingmachines/inkling-2-mini",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 695,
+   "output_tokens": 38,
+   "seconds": 1.7218701670644805,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 458,
+   "output_tokens": 26,
+   "seconds": 0.8773340419866145,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 404,
+   "output_tokens": 22,
+   "seconds": 0.9186837919987738,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 650,
+   "output_tokens": 20,
+   "seconds": 0.8704999999608845,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 656,
+   "output_tokens": 20,
+   "seconds": 0.8082903750473633,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 378,
+   "output_tokens": 26,
+   "seconds": 0.8188374580349773,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 428,
+   "output_tokens": 26,
+   "seconds": 0.836744875065051,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 328,
+   "output_tokens": 22,
+   "seconds": 0.8166365419747308,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 349,
+   "output_tokens": 25,
+   "seconds": 0.8608000829117373,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 482,
+   "output_tokens": 25,
+   "seconds": 0.8206863750237972,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 477,
+   "output_tokens": 23,
+   "seconds": 0.8175677910912782,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 525,
+   "output_tokens": 25,
+   "seconds": 0.836247583036311,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 688,
+   "output_tokens": 22,
+   "seconds": 0.8748903750674799,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 288,
+   "output_tokens": 23,
+   "seconds": 0.8580587920732796,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 297,
+   "output_tokens": 23,
+   "seconds": 0.9601167909568176,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 646,
+   "output_tokens": 23,
+   "seconds": 0.9084706250578165,
+   "error": null
+  },
+  {
+   "model": "openai/gpt-5.4-nano",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 565,
+   "output_tokens": 22,
+   "seconds": 0.8624544999329373,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 429,
+   "output_tokens": 25,
+   "seconds": 0.9612125830026343,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 356,
+   "output_tokens": 21,
+   "seconds": 1.3678739169845358,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 659,
+   "output_tokens": 19,
+   "seconds": 0.6018632500199601,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 642,
+   "output_tokens": 19,
+   "seconds": 1.0005070839542896,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 348,
+   "output_tokens": 25,
+   "seconds": 0.9014227919979021,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 401,
+   "output_tokens": 25,
+   "seconds": 0.8505892499815673,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 296,
+   "output_tokens": 21,
+   "seconds": 0.9154020419809967,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 306,
+   "output_tokens": 21,
+   "seconds": 0.9660561250057071,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 464,
+   "output_tokens": 24,
+   "seconds": 1.1606669999891892,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 428,
+   "output_tokens": 24,
+   "seconds": 0.7391372499987483,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 540,
+   "output_tokens": 24,
+   "seconds": 0.9848580000689253,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 658,
+   "output_tokens": 24,
+   "seconds": 1.103590541984886,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 242,
+   "output_tokens": 21,
+   "seconds": 1.1713688329327852,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 254,
+   "output_tokens": 21,
+   "seconds": 0.8296503749443218,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 653,
+   "output_tokens": 22,
+   "seconds": 0.8743515000678599,
+   "error": null
+  },
+  {
+   "model": "google/gemini-3.1-flash-lite",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 522,
+   "output_tokens": 22,
+   "seconds": 0.6373579578939825,
+   "error": null
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "0",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.24559416598640382,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "1",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.2465950419427827,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "2",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.22796183405444026,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "3",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.20430833392310888,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "4",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.2300859580282122,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "5",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.21135137509554625,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "6",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.21749549999367446,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "7",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.19319850008469075,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "8",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.223087124992162,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "9",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.23060229199472815,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "10",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.19973699992988259,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "11",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.7232538750395179,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "12",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.23004516691435128,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "13",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.23600462498143315,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "14",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.23670791694894433,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "meta/muse-ember",
+   "role": "study",
+   "item": "15",
+   "output": null,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.20874512509908527,
+   "error": "ModelRequestRejectedError: status_code: 400, model_name: meta/muse-ember, body: {'message': 'Reasoning is mandatory for this endpoint and cannot be disabled.', 'code': 400, 'metadata': {'provider_name': None}}"
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 502,
+   "output_tokens": 21,
+   "seconds": 1.4140062920050696,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 422,
+   "output_tokens": 16,
+   "seconds": 0.5432059159502387,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 727,
+   "output_tokens": 14,
+   "seconds": 0.5189988340716809,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 703,
+   "output_tokens": 14,
+   "seconds": 0.5465964169707149,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 419,
+   "output_tokens": 21,
+   "seconds": 0.978390833013691,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 471,
+   "output_tokens": 21,
+   "seconds": 0.9565135840093717,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 365,
+   "output_tokens": 16,
+   "seconds": 0.5245740410173312,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 383,
+   "output_tokens": 16,
+   "seconds": 0.49379129195585847,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 544,
+   "output_tokens": 20,
+   "seconds": 1.078927000053227,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 515,
+   "output_tokens": 16,
+   "seconds": 0.47006787499412894,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 609,
+   "output_tokens": 20,
+   "seconds": 1.0483129160711542,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 740,
+   "output_tokens": 20,
+   "seconds": 1.4097134999465197,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 316,
+   "output_tokens": 17,
+   "seconds": 0.5720316669903696,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 328,
+   "output_tokens": 17,
+   "seconds": 0.4979642500402406,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 731,
+   "output_tokens": 17,
+   "seconds": 0.5309922910528257,
+   "error": null
+  },
+  {
+   "model": "mistralai/ministral-8b-2512",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 592,
+   "output_tokens": 16,
+   "seconds": 0.9969542910112068,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "0",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 683,
+   "output_tokens": 46,
+   "seconds": 0.8364454170223325,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "1",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 618,
+   "output_tokens": 42,
+   "seconds": 0.5968775840010494,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "2",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 861,
+   "output_tokens": 40,
+   "seconds": 1.3978790839901194,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "3",
+   "output": {
+    "study_type": "clinical trial"
+   },
+   "input_tokens": 859,
+   "output_tokens": 40,
+   "seconds": 0.8016130409669131,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "4",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 606,
+   "output_tokens": 46,
+   "seconds": 0.8056795001029968,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "5",
+   "output": {
+    "study_type": "computational model, software or machine learning"
+   },
+   "input_tokens": 654,
+   "output_tokens": 46,
+   "seconds": 0.48063924990128726,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "6",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 554,
+   "output_tokens": 42,
+   "seconds": 0.5321535839466378,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "7",
+   "output": {
+    "study_type": "lab or animal experiment"
+   },
+   "input_tokens": 567,
+   "output_tokens": 42,
+   "seconds": 0.5177537089912221,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "8",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 699,
+   "output_tokens": 46,
+   "seconds": 0.8822038329672068,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "9",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 700,
+   "output_tokens": 46,
+   "seconds": 0.4756309170043096,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "10",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 750,
+   "output_tokens": 46,
+   "seconds": 0.47969729197211564,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "11",
+   "output": {
+    "study_type": "measurement or observation of the physical world"
+   },
+   "input_tokens": 915,
+   "output_tokens": 46,
+   "seconds": 0.5868588750017807,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "12",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 512,
+   "output_tokens": 42,
+   "seconds": 0.7748725420096889,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "13",
+   "output": {
+    "study_type": "theory or mathematical proof"
+   },
+   "input_tokens": 524,
+   "output_tokens": 42,
+   "seconds": 0.5236925419885665,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "14",
+   "output": {
+    "study_type": "observational study of people"
+   },
+   "input_tokens": 872,
+   "output_tokens": 43,
+   "seconds": 0.58503679104615,
+   "error": null
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "role": "study",
+   "item": "15",
+   "output": {
+    "study_type": "review or meta-analysis"
+   },
+   "input_tokens": 770,
+   "output_tokens": 42,
+   "seconds": 1.8919771669898182,
+   "error": null
+  }
+ ]
+}

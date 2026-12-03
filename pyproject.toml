@@ -1,0 +1,45 @@
+[project]
+name = "scholar-digest-ai"
+version = "2.0.0"
+description = "Make scientific papers understandable: grounded, level-aware answers with related-paper research."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai-slim[openrouter]",
+    "pdfplumber",
+    "beautifulsoup4",
+    "lxml",
+    "feedparser",
+    "python-dotenv",
+    "httpx",
+]
+
+[project.scripts]
+scholar-digest = "scholar_digest.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.10"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "scholar_digest"
+
+[dependency-groups]
+# The web UI is optional: `pip install scholar-digest-ai` gets the library + CLI only.
+# `uv sync` in this repo (and Streamlit Cloud, which syncs uv.lock) also installs `ui`.
+ui = ["streamlit"]
+dev = ["pytest", "ruff"]
+evals = ["pydantic-evals", "logfire"]
+# Native Jev decision model: DECISION_MODEL=typesafe:jev-latest plus TYPESAFE_API_KEY.
+typesafe = ["pydantic-ai-slim[typesafe]"]
+
+[tool.uv]
+default-groups = ["dev", "ui"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

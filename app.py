@@ -1,401 +1,212 @@
+import asyncio
+import logging
+import os
+from contextlib import contextmanager
+
+import dotenv
 import streamlit as st
-import emoji
-from transformers import AutoTokenizer, AutoModel
-import io
+from pydantic_ai.exceptions import AgentRunError, UsageLimitExceeded
+from streamlit.runtime.scriptrunner import get_script_run_ctx
 
-from services.etl import (
-    extract_doi_text,
-    extract_text_from_uploaded_pdf,  # your helper for PDF
-)
-from services.embeddings import (
-    init_in_memory_db,
-    add_embeddings,
-    search_database,
-)
-from services.llm import ScholarDigestAI
+from scholar_digest import config
+from scholar_digest.agent import ReaderProfile, Result, ask, load
+from scholar_digest.audience import AUDIENCES, LENGTHS
+from scholar_digest.etl import figure_image, load_upload
+from scholar_digest.paper import Paper
 
-ROBOT_EMOJI = emoji.emojize(":robot:")
-DATA_LOADING_EMOJI = emoji.emojize(":hourglass_flowing_sand:")
-GREEN_CHECKMARK_EMOJI = emoji.emojize(":heavy_check_mark:")
-LINK_EMOJI = emoji.emojize(":link:")
-PDF_EMOJI = emoji.emojize(":page_facing_up:")
-SETTINGS_EMOJI = emoji.emojize(":gear:")
+DEFAULT_DOI = "https://doi.org/10.1038/s41586-021-03819-2"
 
-# WORD LIMIT THRESHOLD
-MAX_WORDS = 20_000
+dotenv.load_dotenv()
+os.environ.setdefault("PYDANTIC_AI_NO_BANNER", "1")
+
+if os.getenv("LOGFIRE_TOKEN"):  # optional tracing: `uv sync --group evals` installs logfire
+    import logfire
+
+    logfire.configure()
+    logfire.instrument_pydantic_ai()
 
 
-def _initialise_embeddings_model(model_name):
-    return {
-        "name": model_name,
-        "tokenizer": AutoTokenizer.from_pretrained(model_name),
-        "model": AutoModel.from_pretrained(model_name),
-    }
+class StatusLog(logging.Handler):
+    """Streams scholar_digest progress lines into a Streamlit status box."""
+
+    def __init__(self, box):
+        super().__init__(logging.INFO)
+        self.box = box
+
+    def emit(self, record: logging.LogRecord) -> None:
+        if get_script_run_ctx() is not None:  # worker threads can't draw; their lines are skipped
+            self.box.text(record.getMessage())
+
+
+@contextmanager
+def progress(label: str):
+    logger = logging.getLogger("scholar_digest")
+    with st.status(label, expanded=True) as box:
+        handler, level = StatusLog(box), logger.level
+        logger.addHandler(handler)
+        logger.setLevel(logging.INFO)
+        try:
+            yield box
+        finally:
+            logger.removeHandler(handler)
+            logger.setLevel(level)
+
+
+@st.cache_data(show_spinner=False, max_entries=50)
+def load_public_paper(identifier: str) -> Paper | None:
+    if identifier.lower().endswith(".pdf") and not identifier.startswith("https://"):
+        return None  # never read server-side files named in the text box
+    try:
+        return load(identifier)
+    except ValueError:
+        return None
+
+
+def get_paper(identifier: str | None, upload) -> Paper | None:
+    """Public papers are cached across sessions; uploads only live in this session."""
+    if identifier:
+        key = identifier.strip()
+        paper = load_public_paper(key)
+    else:
+        key = f"upload:{upload.name}:{upload.size}"
+        if st.session_state.get("paper_key") != key:
+            st.session_state["upload_paper"] = load_upload(upload.getvalue(), upload.name)
+        paper = st.session_state["upload_paper"]
+    if st.session_state.get("paper_key") != key:  # new paper: forget the old conversation
+        st.session_state["paper_key"], st.session_state["history"] = key, []
+    return paper
+
+
+def render(res: Result, paper: Paper) -> None:
+    answer = res.answer
+    st.markdown("### Answer")
+    st.markdown(answer.markdown)
+    for caveat in answer.caveats:
+        st.caption(f"⚠️ {caveat}")
+
+    if res.notes:
+        full = sum(n.read_level == "fulltext" for n in res.notes)
+        st.markdown(
+            f"**Consulted {len(res.notes)} related paper(s):** "
+            f"{full} full text, {len(res.notes) - full} abstract only."
+        )
+        with st.expander("Related papers"):
+            for n in res.notes:
+                st.markdown(
+                    f"**{n.title}** ({n.year}) · {n.type or 'paper'} · *{n.relation}* · {n.read_level} · "
+                    f"[OpenAlex](https://openalex.org/{n.work_id})\n\n{n.finding}\n\n"
+                    f"> {n.quote} {'✅' if n.verified else '⚠️ quote not verified'}"
+                )
+
+    with st.expander("Sources and verified quotes"):
+        for i, c in enumerate(answer.claims, 1):
+            mark = "✅" if c.verified else "⚠️ not found verbatim in the source"
+            st.markdown(f"**[{i}]** `{c.source_id}` {mark}\n\n> {c.quote}")
+
+    cited = {c.source_id for c in answer.claims}
+    for fig in (f for f in paper.figures if f.id in cited):
+        image = figure_image(paper, fig) if paper.figures_displayable else None
+        if image:
+            credit = paper.authors or "the authors"
+            licence = "your upload" if paper.source == "upload" else (paper.license or "")[:80]
+            st.image(image, caption=f"{fig.label}. {credit}, {paper.title}. Licence: {licence}")
+        elif paper.doi:
+            st.markdown(
+                f"{fig.label}: see the [original paper](https://doi.org/{paper.doi}) "
+                "(not reproduced here: the licence does not allow it or the image is unavailable)."
+            )
+
+    u = res.usage
+    cost = f" · ${u.cost:.4f}" if u.cost else ""
+    st.caption(
+        f"{u.requests} model requests · {u.input_tokens:,} input tokens "
+        f"({u.cache_read_tokens:,} cached) · {u.output_tokens:,} output tokens{cost}"
+    )
 
 
 def main():
-    # -- Session State Vars --
-    if "doi_list" not in st.session_state:
-        st.session_state["doi_list"] = []
-    if "previous_dois" not in st.session_state:
-        st.session_state["previous_dois"] = []
-    if "dataset_loaded" not in st.session_state:
-        st.session_state["dataset_loaded"] = False
-    if "full_text" not in st.session_state:
-        st.session_state["full_text"] = ""
-    if "title" not in st.session_state:
-        st.session_state["title"] = ""
-    if "scholar_ai" not in st.session_state:
-        st.session_state["scholar_ai"] = None
-    if "embeddings_db" not in st.session_state:
-        st.session_state["embeddings_db"] = init_in_memory_db()
-    if "embeddings_model" not in st.session_state:
-        st.session_state["embeddings_model"] = None
-
-    # Dark theme HTML content
-    html_content = """
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="UTF-8">
-  <style>
-    .styled-box {
-      background-color: #2B2B2B; /* darker gray backdrop */
-      border: 1px solid #444;    /* subtle border */
-      border-radius: 8px;
-      padding: 16px;
-      margin-top: 10px;
-      font-family: Arial, sans-serif;
-    }
-
-    .styled-box h2 {
-      color: #fafafa;
-      margin-top: 0;
-      margin-bottom: 0.5em;
-    }
-
-    .styled-box p {
-      font-size: 1.05em;
-      line-height: 1.5;
-      color: #f2f2f2;
-      margin: 0.5em 0;
-    }
-
-    a {
-      color: #56B4E9;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-
-    /* Example for highlighting a specific word or phrase */
-    .highlight {
-      color: #EF8354;
-      font-weight: bold;
-    }
-  </style>
-</head>
-<body>
-  <div class="styled-box">
-    <h2>ScholarDigestAI</h2>
-    <p>
-      <strong>ScholarDigestAI</strong> is an <em>AI assistant</em> that helps you
-      digest scientific papers.
-    </p>
-    <p>
-    Enter an article <strong class="highlight">DOI</strong> from 
-      <a href="https://www.biorxiv.org/" target="_blank">BioRxiv</a>,
-      <a href="https://pmc.ncbi.nlm.nih.gov/" target="_blank">PubMed Central</a>, or
-      <a href="https://arxiv.org/" target="_blank">arXiv</a>, or upload a PDF file.
-    </p>
-  </div>
-</body>
-</html>
-"""
-    st.html(html_content)
-
-    # --- Radio Button: Select Input Type ---
-    doi_option = f"Enter a DOI {LINK_EMOJI}"
-    pdf_option = f"Upload a PDF {PDF_EMOJI}"
-    input_mode = st.radio(
-        "Choose your input method:", [doi_option, pdf_option], index=0
+    st.set_page_config(page_title="ScholarDigestAI", page_icon="📄")
+    st.title("ScholarDigestAI")
+    st.markdown(
+        "Understand scientific papers at your level. Enter a DOI or a link from "
+        "[PubMed Central](https://pmc.ncbi.nlm.nih.gov/), [bioRxiv](https://www.biorxiv.org/) "
+        "or [arXiv](https://arxiv.org/), or upload a PDF. Every claim cites a quote checked "
+        "against the source, and related papers are read when your question needs them."
     )
+    if not os.getenv("OPENROUTER_API_KEY"):
+        st.error("Set OPENROUTER_API_KEY (environment or .env) to use this app.")
+        return
 
-    uploaded_pdf = None
-    dois_input = ""
-
-    if input_mode == doi_option:
-        # DOI Input
-        dois_input = st.text_area(
-            "Enter DOI(s) or URLs, one per line:",
-            value="https://doi.org/10.1101/2023.07.19.549542",
-            height=65,
-        )
+    doi_option, pdf_option = "Enter a DOI 🔗", "Upload a PDF 📄"
+    mode = st.radio("Choose your input method:", [doi_option, pdf_option], horizontal=True)
+    identifier = upload = None
+    if mode == doi_option:
+        identifier = st.text_input("DOI or URL:", value=DEFAULT_DOI)
     else:
-        # PDF Upload
-        uploaded_pdf = st.file_uploader(
-            "Upload a PDF file", type=["pdf"], accept_multiple_files=False
-        )
+        upload = st.file_uploader("Upload a PDF file", type=["pdf"])
 
-    # Question Input
-    question_input = st.text_area(
+    question = st.text_area(
         "Ask a question or request a summary:",
         value="Please provide a summary of the key findings, and discuss their implications.",
-        height=65,
+        height=80,
     )
 
-    # Collapsible area for additional parameters
-    with st.expander(f"Additional Settings {SETTINGS_EMOJI}"):
-        techincal_level = st.selectbox(
-            "Select Technical Level",
-            [
-                "elementary",
-                "high school",
-                "non-specialist",
-                "undergrad",
-                "domain expert",
-            ],
-            index=1,
+    with st.expander("Additional Settings ⚙️"):
+        level = st.selectbox("Reader", list(AUDIENCES), index=1)
+        st.caption(AUDIENCES[level].blurb)
+        length = st.radio("Length", LENGTHS, index=1, horizontal=True)
+        language = st.text_input("Response language:", "English")
+        options = [f"{t} · {k}" for t, models in config.RESEARCH_TIERS.items() for k in models]
+        tier, key = st.selectbox("Model", options).split(" · ")
+        st.caption(config.RESEARCH_TIERS[tier][key]["strength"])
+        model = config.research_model(key)
+        extra = st.text_area("Also consider these papers (DOIs, one per line):", height=68)
+
+    if not st.button("Ask AI"):
+        return
+    if not (identifier and identifier.strip()) and not upload:
+        st.error("Please enter a DOI or upload a PDF.")
+        return
+    if not question.strip():
+        st.error("Please enter a question.")
+        return
+
+    with progress("⏳ Loading paper…") as box:
+        paper = get_paper(identifier, upload)
+        box.update(
+            label="Paper loaded" if paper else "Couldn't load the paper",
+            expanded=False,
+            state="complete" if paper else "error",
         )
-        model_choice = st.selectbox(
-            "Select Model",
-            [
-                "meta-llama/llama-3.3-70b-instruct",
-                "mistralai/ministral-8b",
-                "google/gemini-flash-1.5",
-                "deepseek/deepseek-chat",
-                "openrouter/auto",
-            ],
-            index=2,
+    if paper is None:
+        st.error(
+            "Couldn't get the paper's full text. bioRxiv often blocks automated downloads, "
+            "and paywalled papers aren't available: try uploading the PDF instead."
         )
-        format_choice = st.selectbox(
-            "How should the response be formatted?",
-            ["TL;DR", "Concise Bullet Points", "Short summary", "Detailed summary"],
-            index=1,
-        )
-        language_choice = st.text_input(
-            "What language should the AI respond in?:", "English"
-        )
+        return
+    words = sum(len(s.text.split()) for s in paper.sections)
+    st.success(f"Loaded **{paper.title}** ({words:,} words, {len(paper.figures)} figures).")
+    if paper.is_retracted:
+        st.error("⚠️ This paper has been retracted.")
 
-    # Determine button label
-    button_label = (
-        "Ask AI" if not st.session_state["dataset_loaded"] else "Ask Another Question"
-    )
-    ask_btn = st.button(button_label)
-
-    if ask_btn:
-        # Branch based on input mode
-        if input_mode == doi_option:
-            # -- Handle DOI/URL logic --
-            new_doi_list = [d.strip() for d in dois_input.split("\n") if d.strip()]
-            if not new_doi_list:
-                st.error("Please enter at least one DOI or URL.")
-                return
-
-            # Check if DOIs changed
-            if new_doi_list != st.session_state["previous_dois"]:
-                # Re-init data
-                st.session_state["dataset_loaded"] = False
-                st.session_state["embeddings_db"] = init_in_memory_db()
-                st.session_state["previous_dois"] = new_doi_list
-                st.session_state["doi_list"] = new_doi_list
-
-                with st.spinner(f"{DATA_LOADING_EMOJI} Loading Data..."):
-                    if len(new_doi_list) == 1:
-                        # Single paper scenario
-                        doc_data = extract_doi_text(new_doi_list[0])
-                        if doc_data is None:
-                            st.warning(f"Failed to fetch text for `{new_doi_list[0]}`.")
-                            return
-
-                        # Store text, get word count
-                        st.session_state["full_text"] = doc_data.get("text", "")
-                        word_count = len(st.session_state["full_text"].split())
-                        st.session_state["title"] = doc_data.get("title", "")
-
-                        # If the doc is bigger than MAX_WORDS => embed
-                        if word_count > MAX_WORDS:
-                            st.write(
-                                f"Document has {word_count:,} words, exceeding {MAX_WORDS:,}. "
-                                "Building embeddings for more efficient retrieval..."
-                            )
-                            if st.session_state["embeddings_model"] is None:
-                                st.session_state["embeddings_model"] = (
-                                    _initialise_embeddings_model(
-                                        "NeuML/pubmedbert-base-embeddings"
-                                    )
-                                )
-                            # Use the add_embeddings approach – but we adapt it for a single doc
-                            added_data = add_embeddings(
-                                doc_data,
-                                st.session_state["embeddings_model"]["model"],
-                                st.session_state["embeddings_model"]["tokenizer"],
-                                st.session_state["embeddings_db"],
-                            )
-                            # Clear out the full_text, so we rely on embeddings
-                            st.session_state["full_text"] = ""
-                            st.session_state["scholar_ai"] = ScholarDigestAI(
-                                article_text=""
-                            )
-                            st.success(
-                                f"Generated embeddings for `{doc_data.get('title', '')}` "
-                                f"({word_count:,} words)."
-                            )
-                        else:
-                            # Smaller doc => pass entire text
-                            st.session_state["scholar_ai"] = ScholarDigestAI(
-                                article_text=st.session_state["full_text"]
-                            )
-                            st.success(
-                                f"Fetched `{st.session_state['title']}` "
-                                f"({word_count:,} words)."
-                            )
-
-                    else:
-                        # Multiple papers => embeddings approach (unchanged)
-                        if st.session_state["embeddings_model"] is None:
-                            st.session_state["embeddings_model"] = (
-                                _initialise_embeddings_model(
-                                    "NeuML/pubmedbert-base-embeddings"
-                                )
-                            )
-                        st.markdown(
-                            f"Building embeddings for {len(new_doi_list)} papers "
-                            f"with `{st.session_state['embeddings_model']['name']}`..."
-                        )
-                        for doi in new_doi_list:
-                            single_data = extract_doi_text(doi)
-                            added_data = add_embeddings(
-                                single_data,
-                                st.session_state["embeddings_model"]["model"],
-                                st.session_state["embeddings_model"]["tokenizer"],
-                                st.session_state["embeddings_db"],
-                            )
-                            if added_data is None:
-                                st.warning(f"Failed to fetch text for `{doi}`.")
-                            else:
-                                st.success(
-                                    f"Generated embeddings for `{added_data.get('title', '')}` "
-                                    f"({len(added_data.get('text', '').split()):,} words)."
-                                )
-                        # No single large text
-                        st.session_state["full_text"] = ""
-                        st.session_state["title"] = "Multiple DOIs"
-                        st.session_state["scholar_ai"] = ScholarDigestAI(
-                            article_text=""
-                        )
-
-                    st.session_state["dataset_loaded"] = True
-                    st.write(f"{GREEN_CHECKMARK_EMOJI} Data Loaded.")
-
-        else:
-            # -- Handle PDF logic --
-            if not uploaded_pdf:
-                st.error("Please upload a PDF file.")
-                return
-
-            if (
-                "pdf_filename" not in st.session_state
-                or st.session_state["pdf_filename"] != uploaded_pdf.name
-            ):
-                # Reload data only if a different PDF was uploaded
-                st.session_state["pdf_filename"] = uploaded_pdf.name
-                st.session_state["dataset_loaded"] = False
-                st.session_state["embeddings_db"] = init_in_memory_db()
-                st.session_state["doi_list"] = []
-                st.session_state["previous_dois"] = []
-
-                with st.spinner(f"{DATA_LOADING_EMOJI} Reading PDF..."):
-                    pdf_text = extract_text_from_uploaded_pdf(uploaded_pdf)
-                    word_count = len(pdf_text.split())
-                    if word_count < 10:
-                        st.warning("Failed to extract sufficient text from PDF.")
-                        return
-
-                    st.session_state["full_text"] = pdf_text
-                    st.session_state["title"] = uploaded_pdf.name
-
-                    # Decide if we embed based on size
-                    if word_count > MAX_WORDS:
-                        st.write(
-                            f"PDF has {word_count:,} words, exceeding {MAX_WORDS:,}. "
-                            "Building embeddings for more efficient retrieval..."
-                        )
-                        if st.session_state["embeddings_model"] is None:
-                            st.session_state["embeddings_model"] = (
-                                _initialise_embeddings_model(
-                                    "NeuML/pubmedbert-base-embeddings"
-                                )
-                            )
-                        # We'll adapt add_embeddings to handle a dictionary as well
-                        add_dict = {
-                            "text": pdf_text,
-                            "title": uploaded_pdf.name,
-                            "doi": uploaded_pdf.name,  # or some identifier
-                        }
-                        add_embeddings(
-                            add_dict,
-                            st.session_state["embeddings_model"]["model"],
-                            st.session_state["embeddings_model"]["tokenizer"],
-                            st.session_state["embeddings_db"],
-                        )
-                        # Clear out the large text
-                        st.session_state["full_text"] = ""
-                        st.session_state["scholar_ai"] = ScholarDigestAI(
-                            article_text=""
-                        )
-                        st.success(
-                            f"Generated embeddings for `{uploaded_pdf.name}` "
-                            f"({word_count:,} words)."
-                        )
-                    else:
-                        st.session_state["scholar_ai"] = ScholarDigestAI(
-                            article_text=st.session_state["full_text"]
-                        )
-                        st.success(
-                            f"Uploaded and extracted text from `{uploaded_pdf.name}`, "
-                            f"({word_count:,} words)."
-                        )
-                st.session_state["dataset_loaded"] = True
-                st.write(f"{GREEN_CHECKMARK_EMOJI} Data Loaded.")
-
-        # --- Now ask the question ---
-        if not st.session_state["dataset_loaded"]:
-            st.error("Data couldn't be loaded. Check your input and retry.")
-            return
-
-        if not question_input.strip():
-            st.error("Please enter a question.")
-            return
-
-        # If we either have multiple DOIs or a single doc above limit, we rely on embeddings
-        relevant_sections = None
-        # If there's anything in the embeddings DB, let's do a search for relevant chunks
-        if (
-            st.session_state["embeddings_db"].n_docs > 0
-            and st.session_state["embeddings_model"]
-        ):
-            relevant_sections = search_database(
-                query=question_input,
-                embedding_model=st.session_state["embeddings_model"]["model"],
-                tokenizer=st.session_state["embeddings_model"]["tokenizer"],
-                db=st.session_state["embeddings_db"],
-                top_k=min(st.session_state["embeddings_db"].n_docs, 20),
+    profile = ReaderProfile(level=level, length=length, language=language)
+    extra_dois = [d.strip() for d in extra.splitlines() if d.strip()]
+    with progress("🤖 Working: models, papers and decisions appear here") as box:
+        try:
+            res = asyncio.run(
+                ask(paper, question, profile, model, st.session_state["history"], extra_dois)
             )
-
-        with st.spinner(f"{emoji.emojize(':robot:')} AI is thinking..."):
-            response = st.session_state["scholar_ai"].ask_question(
-                question=question_input,
-                technical_level=techincal_level,
-                format=format_choice,
-                language=language_choice,
-                model=model_choice,
-                relevant_sections=relevant_sections,
-            )
-
-        st.markdown("### AI Response:")
-        st.markdown(response)
+        except UsageLimitExceeded:
+            box.update(label="Stopped: token budget", state="error")
+            st.error("This question hit the token budget. Try a narrower question.")
+            return
+        except AgentRunError as e:
+            box.update(label="The AI request failed", state="error")
+            st.error(f"The AI request failed: {e}")
+            return
+        box.update(label="Done: how this answer was built", state="complete", expanded=False)
+    st.session_state["history"].append((question, res.answer.markdown))
+    render(res, paper)
 
 
 if __name__ == "__main__":
