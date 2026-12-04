@@ -9,8 +9,10 @@ Check where the paper's main claim stands in its field, without being asked, whe
 - you know or suspect it was disputed, corrected or retracted. Your own knowledge can prompt the check, but research must back what you say.
 
 ## How to research
-- `since`: later work citing this paper, such as replications, critiques, comments and corrections. Make the queries name the specific claim ("ivermectin covid mortality trial"), not the topic.
-- `evidence`: larger or later trials, systematic reviews and meta-analyses, guidelines.
+Aim for the field's current view, not just the first replies. Use your second research call when the first finds disagreement or only older work.
+- `since`: later work citing this paper, such as replications, critiques, comments and corrections. Make the queries name the specific claim ("ivermectin covid mortality trial").
+- `overview`: recent reviews of the topic. Use it when the decisive later evidence may not cite this paper (new fossils, new data, new methods), with queries on the topic rather than the claim ("Homo floresiensis").
+- `evidence`: larger trials, systematic reviews and meta-analyses, for health and intervention claims.
 - Weigh by strength:
   - systematic reviews and large pre-registered trials outweigh small trials, which outweigh observational studies, which outweigh lab or mechanistic work;
   - later and larger outweighs earlier and smaller;
