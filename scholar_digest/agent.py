@@ -187,7 +187,7 @@ async def research(ctx: RunContext[Deps], need: str, queries: list[str], intent:
             fast-charging batteries" or "how this compares with earlier electrode designs".
         queries: 1-3 keyword searches of 2-5 words each, e.g. "fast charging anode
             review" (not sentences, and not the paper's title). Every word must match.
-        intent: overview (recent reviews), evidence (meta-analyses, trials, replications),
+        intent: overview (recent reviews and the most-cited papers since this one), evidence (meta-analyses, trials, replications),
             foundations (the paper's most-cited references), since (later work citing this
             paper: replications, disputes), methods (method lineage).
     """
@@ -490,14 +490,14 @@ def load(source: str | Path) -> Paper:
         paper = load_upload(path.read_bytes(), path.name)
     else:
         paper = load_paper(str(source))
-        paper = enrich(paper) if paper else None
-        if paper and paper.work_id:
-            log.info(
-                "  OpenAlex %s: %d references%s",
-                paper.work_id,
-                len(paper.referenced_works),
-                ", RETRACTED" if paper.is_retracted else "",
-            )
+    paper = enrich(paper) if paper else None
+    if paper and paper.work_id:
+        log.info(
+            "  OpenAlex %s: %d references%s",
+            paper.work_id,
+            len(paper.referenced_works),
+            ", RETRACTED" if paper.is_retracted else "",
+        )
     if paper is None:
         raise ValueError(
             f"Couldn't get the full text of {source}. Publishers and bioRxiv often block "

@@ -35,6 +35,7 @@ class Paper(BaseModel):
     pdf_bytes: bytes | None = Field(default=None, exclude=True, repr=False)
     # Filled from OpenAlex at load time (scholar_digest.research.enrich).
     work_id: str | None = None
+    year: int | None = None
     referenced_works: list[str] = []
     topic_id: str | None = None  # OpenAlex primary topic, e.g. T10181: used to find reviews
     is_retracted: bool = False

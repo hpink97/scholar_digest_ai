@@ -86,11 +86,33 @@ def lookup_doi(doi: str) -> dict | None:
     )
 
 
+DOI_RE = re.compile(r"\b10\.\d{4,9}/[^\s\"<>]+")
+
+
+def _doi_from_text(paper: Paper) -> tuple[str, dict] | None:
+    """The first DOI on an uploaded PDF's first two pages, kept only if OpenAlex's title for it
+    is there too: a DOI on page 1 can belong to a cited paper rather than this one."""
+    head = " ".join(s.text for s in paper.sections[:2])
+    m = DOI_RE.search(head)
+    work = m and lookup_doi(m.group().rstrip(".,;)"))
+    title = set(normalise((work or {}).get("title") or "").split())
+    if title and len(title & set(normalise(head).split())) >= 0.8 * len(title):
+        return m.group().rstrip(".,;)"), work
+    return None
+
+
 def enrich(paper: Paper) -> Paper:
-    """Attach OpenAlex id, references and retraction status to the main paper."""
-    work = lookup_doi(paper.doi) if paper.doi else None
+    """Attach OpenAlex id, references and retraction status to the main paper. An upload
+    without a DOI is matched by the DOI printed on it, so research can find later work."""
+    work = None
+    if paper.doi:
+        work = lookup_doi(paper.doi)
+    elif found := _doi_from_text(paper):
+        paper.doi, work = found
+        paper.title = work["title"]  # uploads are titled by file name
     if work:
         paper.work_id = _short_id(work["id"])
+        paper.year = work.get("publication_year")
         paper.referenced_works = [_short_id(w) for w in work.get("referenced_works", [])]
         paper.is_retracted = bool(work.get("is_retracted"))
         paper.topic_id = _short_id((work.get("primary_topic") or {}).get("id") or "") or None
@@ -132,6 +154,9 @@ def search_candidates(
         search = f",title_and_abstract.search:{q}" if q else ""
         if intent == "overview":
             found += _works(f"type:review,{recent}{search}")
+            if q:  # later landmark papers: the evidence that moved a field is often not a review
+                since = f"from_publication_date:{paper.year or date.today().year - 8}-01-01"
+                found += _works(f"{since}{search}", sort="cited_by_count:desc", n=4)
         elif intent == "evidence":
             found += _works(
                 f"title_and_abstract.search:{q} "

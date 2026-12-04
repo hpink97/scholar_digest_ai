@@ -267,6 +267,18 @@ def test_reviews_get_reserved_slots_and_win_ties(monkeypatch):
     assert research.pick([article, review], [2, 2])[0] is review
 
 
+def test_overview_adds_most_cited_papers_since_the_paper(monkeypatch):
+    calls = []
+    monkeypatch.setattr(research, "_works", lambda f, sort=None, n=8: calls.append((f, sort)) or [])
+    research.search_candidates(
+        PAPER.model_copy(update={"year": 2014}), ["flores"], "overview", [], set()
+    )
+    assert (
+        "from_publication_date:2014-01-01,title_and_abstract.search:flores",
+        "cited_by_count:desc",
+    ) in calls
+
+
 def test_guard_blocks_self_harm_and_off_topic_without_main_run():
     def never(messages, info):
         raise AssertionError("main agent must not run")
