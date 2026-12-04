@@ -184,8 +184,8 @@ async def research(ctx: RunContext[Deps], need: str, queries: list[str], intent:
 
     Args:
         need: one sentence on what you need from other papers, e.g. "real-world uses of
-            fast-charging batteries" or "how this compares with earlier bias-correction methods".
-        queries: 1-3 keyword searches of 2-5 words each, e.g. "quantum query complexity
+            fast-charging batteries" or "how this compares with earlier electrode designs".
+        queries: 1-3 keyword searches of 2-5 words each, e.g. "fast charging anode
             review" (not sentences, and not the paper's title). Every word must match.
         intent: overview (recent reviews), evidence (meta-analyses, trials, replications),
             foundations (the paper's most-cited references), since (later work citing this
