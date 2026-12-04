@@ -86,9 +86,30 @@ def lookup_doi(doi: str) -> dict | None:
     )
 
 
+DOI_RE = re.compile(r"\b10\.\d{4,9}/[^\s\"<>]+")
+
+
+def _doi_from_text(paper: Paper) -> tuple[str, dict] | None:
+    """The first DOI on an uploaded PDF's first two pages, kept only if OpenAlex's title for it
+    is there too: a DOI on page 1 can belong to a cited paper rather than this one."""
+    head = " ".join(s.text for s in paper.sections[:2])
+    m = DOI_RE.search(head)
+    work = m and lookup_doi(m.group().rstrip(".,;)"))
+    title = set(normalise((work or {}).get("title") or "").split())
+    if title and len(title & set(normalise(head).split())) >= 0.8 * len(title):
+        return m.group().rstrip(".,;)"), work
+    return None
+
+
 def enrich(paper: Paper) -> Paper:
-    """Attach OpenAlex id, references and retraction status to the main paper."""
-    work = lookup_doi(paper.doi) if paper.doi else None
+    """Attach OpenAlex id, references and retraction status to the main paper. An upload
+    without a DOI is matched by the DOI printed on it, so research can find later work."""
+    work = None
+    if paper.doi:
+        work = lookup_doi(paper.doi)
+    elif found := _doi_from_text(paper):
+        paper.doi, work = found
+        paper.title = work["title"]  # uploads are titled by file name
     if work:
         paper.work_id = _short_id(work["id"])
         paper.referenced_works = [_short_id(w) for w in work.get("referenced_works", [])]

@@ -13,6 +13,7 @@ from scholar_digest.agent import ReaderProfile, Result, ask, load
 from scholar_digest.audience import AUDIENCES, LENGTHS
 from scholar_digest.etl import figure_image, load_upload
 from scholar_digest.paper import Paper
+from scholar_digest.research import enrich
 
 DEFAULT_DOI = "https://doi.org/10.1038/s41586-021-03819-2"
 
@@ -70,7 +71,8 @@ def get_paper(identifier: str | None, upload) -> Paper | None:
     else:
         key = f"upload:{upload.name}:{upload.size}"
         if st.session_state.get("paper_key") != key:
-            st.session_state["upload_paper"] = load_upload(upload.getvalue(), upload.name)
+            paper = load_upload(upload.getvalue(), upload.name)
+            st.session_state["upload_paper"] = paper and enrich(paper)
         paper = st.session_state["upload_paper"]
     if st.session_state.get("paper_key") != key:  # new paper: forget the old conversation
         st.session_state["paper_key"], st.session_state["history"] = key, []

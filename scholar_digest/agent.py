@@ -489,14 +489,14 @@ def load(source: str | Path) -> Paper:
         paper = load_upload(path.read_bytes(), path.name)
     else:
         paper = load_paper(str(source))
-        paper = enrich(paper) if paper else None
-        if paper and paper.work_id:
-            log.info(
-                "  OpenAlex %s: %d references%s",
-                paper.work_id,
-                len(paper.referenced_works),
-                ", RETRACTED" if paper.is_retracted else "",
-            )
+    paper = enrich(paper) if paper else None
+    if paper and paper.work_id:
+        log.info(
+            "  OpenAlex %s: %d references%s",
+            paper.work_id,
+            len(paper.referenced_works),
+            ", RETRACTED" if paper.is_retracted else "",
+        )
     if paper is None:
         raise ValueError(
             f"Couldn't get the full text of {source}. Publishers and bioRxiv often block "
