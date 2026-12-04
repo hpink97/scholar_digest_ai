@@ -112,6 +112,7 @@ def enrich(paper: Paper) -> Paper:
         paper.title = work["title"]  # uploads are titled by file name
     if work:
         paper.work_id = _short_id(work["id"])
+        paper.year = work.get("publication_year")
         paper.referenced_works = [_short_id(w) for w in work.get("referenced_works", [])]
         paper.is_retracted = bool(work.get("is_retracted"))
         paper.topic_id = _short_id((work.get("primary_topic") or {}).get("id") or "") or None
@@ -153,6 +154,9 @@ def search_candidates(
         search = f",title_and_abstract.search:{q}" if q else ""
         if intent == "overview":
             found += _works(f"type:review,{recent}{search}")
+            if q:  # later landmark papers: the evidence that moved a field is often not a review
+                since = f"from_publication_date:{paper.year or date.today().year - 8}-01-01"
+                found += _works(f"{since}{search}", sort="cited_by_count:desc", n=4)
         elif intent == "evidence":
             found += _works(
                 f"title_and_abstract.search:{q} "

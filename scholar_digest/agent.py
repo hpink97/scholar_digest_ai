@@ -186,7 +186,7 @@ async def research(ctx: RunContext[Deps], need: str, queries: list[str], intent:
             fast-charging batteries" or "how this compares with earlier bias-correction methods".
         queries: 1-3 keyword searches of 2-5 words each, e.g. "quantum query complexity
             review" (not sentences, and not the paper's title). Every word must match.
-        intent: overview (recent reviews), evidence (meta-analyses, trials, replications),
+        intent: overview (recent reviews and the most-cited papers since this one), evidence (meta-analyses, trials, replications),
             foundations (the paper's most-cited references), since (later work citing this
             paper: replications, disputes), methods (method lineage).
     """
