@@ -2,7 +2,8 @@
 """Reader levels and the guides ("skills") that tell the main agent how to answer for each.
 
 Guides are markdown files in skills/, picked by code: the level is chosen by the user and the
-study type by a cheap classifier, so the model never has to decide what to load."""
+study type by a cheap classifier, so the model never has to decide what to load. The
+disputed-findings guide goes to every run: whether a paper is disputed is only known after research."""
 
 from dataclasses import dataclass
 from functools import cache
@@ -113,5 +114,5 @@ def audience(level: str) -> Audience:
 
 
 @cache
-def guide(kind: Literal["audiences", "appraisal"], stem: str) -> str:
+def guide(kind: Literal["audiences", "appraisal", "standing"], stem: str) -> str:
     return (SKILLS / kind / f"{stem}.md").read_text(encoding="utf-8").strip()

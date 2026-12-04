@@ -137,6 +137,7 @@ def paper_and_profile(ctx: RunContext[Deps]) -> str:
             f"This paper is a {ctx.deps.study_type}. Use this checklist for the limitations and "
             f"evidence parts the reader guide asks for:\n{guide('appraisal', stem)}"
         )
+    parts.append(guide("standing", "disputed"))
     parts += [
         f"Length: {prof.length}. Use the matching shape from the reader guide.",
         f"Respond in {prof.language}; translate quotes' meaning, but keep the quote field verbatim.",
@@ -183,8 +184,8 @@ async def research(ctx: RunContext[Deps], need: str, queries: list[str], intent:
 
     Args:
         need: one sentence on what you need from other papers, e.g. "real-world uses of
-            fast-charging batteries" or "how this compares with earlier bias-correction methods".
-        queries: 1-3 keyword searches of 2-5 words each, e.g. "quantum query complexity
+            fast-charging batteries" or "how this compares with earlier electrode designs".
+        queries: 1-3 keyword searches of 2-5 words each, e.g. "fast charging anode
             review" (not sentences, and not the paper's title). Every word must match.
         intent: overview (recent reviews), evidence (meta-analyses, trials, replications),
             foundations (the paper's most-cited references), since (later work citing this

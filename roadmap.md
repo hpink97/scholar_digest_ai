@@ -48,6 +48,7 @@ Each reader level needs its own instructions and its own answer shape, so the ba
 
 - `scholar_digest/skills/audiences/`: 6 reader guides, one per level, each with the same headings and a shape for each length (`brief`, `standard`, `detailed`).
 - `scholar_digest/skills/appraisal/`: 7 study-design checklists, for the undergrad, other-field scientist and domain expert levels.
+- `scholar_digest/skills/standing/disputed.md`: how to check and report where a disputed or non-consensus paper stands. It goes to every reader level, because code can't know a paper is disputed until research runs.
 
 **Why code picks the guides.** PydanticAI can defer skills as capabilities that the model loads with `load_capability`. We don't use that, because the level is chosen by the user and the study type by a cheap classifier (Solar Mini, 15/16 in the benchmark). Code therefore always knows which guide applies. Deferred loading would cost an extra main-model request (re-sending the cached paper) and could pick the wrong guide.
 
